@@ -3,3 +3,4 @@
 .vscode
 .DS_Store
 outfile.txt
+__pycache__/
