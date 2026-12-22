@@ -1,8 +1,15 @@
 
 
 # TEST RESULTS:
-# 16 Correct, 9 Partial, 23 Wrong
-# Answer Quality of 0.427 (sum of verdicts (correct, partial, wrong)/ number of questions)
+# {'CORRECT': 15, 'PARTIAL': 9, 'WRONG': 24}
+# answer quality = 0.406
+# Recall@k where k = 10 is: 0.3191489361702128
+# Retrival Time: 
+#  p50 and p95: [83.59591523 86.40800232]
+# Generation Time: 
+#  p50 and p95: [24.41482667 34.66878362]
+# Total Time: 
+#  p50 and p95: [108.5359294  119.08367363]
 
 
 import numpy as np
@@ -44,7 +51,9 @@ def cosine_sim(uq, em):
     emd = np.dot(em, em)
     return uqem / np.sqrt(uqd * emd)
 
-def find_t10_chunks(question):
+def find_t10_chunks(question, is_test, idx_file_num):
+    chunks = []
+
     with open("outfile.txt", 'w', encoding='utf-8') as otf:
         otf.write('')
     top_10 = [[float('-inf'), float('-inf'), float('-inf')]] # will have file number and line number
@@ -64,7 +73,7 @@ def find_t10_chunks(question):
         del vectors
         gc.collect()
     
-    with open("outfile.txt", 'a', encoding='utf-8') as outfile:
+    with open(f"outfile.txt", 'a', encoding='utf-8') as outfile:
         for i in range(1, 43):
             with open(f"{CHUNKS_DIR}output_{i}.jsonl", 'r', encoding='utf-8') as infile:
                 for j in top_10:
@@ -74,7 +83,15 @@ def find_t10_chunks(question):
                             if id == j[2]:
                                 outfile.write(f"{json.loads(chunk).get("chunk", "").strip()}\n\n")
                                 print("wrote")
+
+                                if is_test:
+                                    chunks.append({
+                                        "chunk": json.loads(chunk).get("chunk", "").strip()
+                                    })
+
                                 break
+    if is_test:
+        json.dump(chunks, open(f"testing pipeline/cosine sim/chunks/chunks_{idx_file_num}.json", "w", encoding="utf-8"), indent=1)
 
 def start_query_gen_thread():
     threading.Thread(target=send_query, daemon=True).start()
@@ -84,7 +101,7 @@ def send_query():
     entry_box.delete(0, tk.END)
     if not user_query:
         return
-    find_t10_chunks(MODEL.encode(user_query, show_progress_bar=True).astype('float32'))
+    find_t10_chunks(MODEL.encode(user_query, show_progress_bar=True).astype('float32'), False, 0)
     entry_box.delete(0, tk.END)
     stream_ai_response(user_query, True)
 

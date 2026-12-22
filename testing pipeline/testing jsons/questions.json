@@ -1,0 +1,626 @@
+[
+ {
+  "type": "single",
+  "question": "What specific characteristics describe the comb scales found on the abdomen of Aedes triseriatus larvae?",
+  "reference_answer": "The scales are organized in a single, irregular line, and each one features a blunt spine that is uniformly fringed with short spinules.",
+  "gold_article": "Aedes triseriatus",
+  "gold_chunk_ids": [
+   [
+    19,
+    446193
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What types of advanced degrees did Boyd earn after completing her undergraduate studies?",
+  "reference_answer": "She obtained two master's degrees: one focused on early childhood education and the other in social work.",
+  "gold_article": "Merle Kodo Boyd",
+  "gold_chunk_ids": [
+   [
+    17,
+    423025
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What athletic activities did James Henry Aloysius Ryan participate in while he was a student, besides his involvement with the cricket team?",
+  "reference_answer": "He played both association football and field hockey during his time at school.",
+  "gold_article": "James Ryan (cricketer)",
+  "gold_chunk_ids": [
+   [
+    28,
+    141232
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What two main components make up the body of *Hasarius cheliceroides*?",
+  "reference_answer": "The spider's body is composed of an oval cephalothorax and a longer abdomen.",
+  "gold_article": "Hasarius cheliceroides",
+  "gold_chunk_ids": [
+   [
+    33,
+    2449
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "In 2010, what placement did the driver achieve during his initial race at Daytona International Speedway?",
+  "reference_answer": "He secured a ninth-place finish in the season opening event.",
+  "gold_article": "Donnie Neuenberger",
+  "gold_chunk_ids": [
+   [
+    10,
+    180904
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What specific event caused the death of the respected lawyer Raúl de Los Reyes and his youngest daughter?",
+  "reference_answer": "The demise was caused by a vehicle ambush carried out by Police chief Fernándo Gomez Miranda.",
+  "gold_article": "Nada personal (1996 TV series)",
+  "gold_chunk_ids": [
+   [
+    9,
+    202231
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "Based on the provided data, what is the difference between the median earnings reported for men and the median earnings reported for women in this community?",
+  "reference_answer": "The median income for males was $32,038, while the median income for females was $28,769.",
+  "gold_article": "Amenia (town), New York",
+  "gold_chunk_ids": [
+   [
+    3,
+    179347
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What is the established viewpoint of Sikhism concerning the practice of animal sacrifice for religious purposes?",
+  "reference_answer": "Sikhism does not endorse the notion of slaughtering creatures to placate a deity. Furthermore, Guru Gobind Singh prohibited the consumption of any meat obtained through such rituals.",
+  "gold_article": "Hinduism and Sikhism",
+  "gold_chunk_ids": [
+   [
+    11,
+    61682
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "In the study of classical rhetoric, what specific additions did M. Aemilio Porto and Francisci Porti provide to the volume of Aristotle's *Artis rhetoricae*?",
+  "reference_answer": "M. Aemilio Porto enhanced the text with a new interpretation, while Francisci Porti included continuous Latin commentaries.",
+  "gold_article": "Franciscus Portus",
+  "gold_chunk_ids": [
+   [
+    31,
+    483236
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What event led to Zaur being labeled an outlaw by the governing powers?",
+  "reference_answer": "He killed a military officer from the Russian forces while defending a soldier who was being mistreated.",
+  "gold_article": "Abrek Zaur",
+  "gold_chunk_ids": [
+   [
+    31,
+    146367
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What specific local celebrations are organized to generate funds for the upkeep of the community building in Abbotsley?",
+  "reference_answer": "The residents hold an annual Feast Week and a Scarecrow Festival.",
+  "gold_article": "Abbotsley",
+  "gold_chunk_ids": [
+   [
+    8,
+    426798
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "Why do the labial consonants represent a deviation from the typical palatalization pattern in the language?",
+  "reference_answer": "The labial sounds are considered an exception because they have lost their forms that were originally palatalized.",
+  "gold_article": "Scottish Gaelic phonology and orthography",
+  "gold_chunk_ids": [
+   [
+    19,
+    434137
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "According to Leif Johnson's review, what specific trait did the game exhibit regarding its ability to incorporate external influences?",
+  "reference_answer": "The reviewer praised the game for having a unique personality and successfully absorbing different influences without being derivative.",
+  "gold_article": "Star Traders: Frontiers",
+  "gold_chunk_ids": [
+   [
+    38,
+    322839
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What events cause the character Mr. Moffatt's business to decline after he returns from his trip to London?",
+  "reference_answer": "His wife is hospitalized and subsequently dies, his daughter leaves for Adelaide, and he is unable to sell the painting.",
+  "gold_article": "Chester Francis Cobb",
+  "gold_chunk_ids": [
+   [
+    39,
+    171524
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "Regarding Tuamarina's demographics, what was the total population recorded in 2023, and how did that number change since the 2018 count?",
+  "reference_answer": "The area had 1,341 inhabitants in 2023, which marked an increase of 78 people from the previous census.",
+  "gold_article": "Tuamarina",
+  "gold_chunk_ids": [
+   [
+    18,
+    150080
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "On what specific date did Susan Irvine pass away?",
+  "reference_answer": "Susan died on September 6, 2019.",
+  "gold_article": "Susan Irvine",
+  "gold_chunk_ids": [
+   [
+    29,
+    229961
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "When an NHL team fails to secure a specific top draft choice because the player was not signed, what type of selection is granted in the following year's draft?",
+  "reference_answer": "The organization receives a compensatory pick that holds the same numerical ranking as the unsigned first-round selection, but it is awarded during the second round.",
+  "gold_article": "NHL entry draft",
+  "gold_chunk_ids": [
+   [
+    5,
+    258529
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What events allowed Jacquelyn McKeever to move from teaching to performing in operatic roles?",
+  "reference_answer": "A music director heard her singing while she was in a local church choir and invited her to a summer vocal workshop, which led to invitations to perform at the Paper Mill Playhouse.",
+  "gold_article": "Jackie McKeever",
+  "gold_chunk_ids": [
+   [
+    25,
+    471700
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "Which two individuals were involved in directing the live performance that was shown on SVT during the band's first television appearance?",
+  "reference_answer": "Stefan Jarl and Jan Lindqvist directed the live performance.",
+  "gold_article": "Lea Riders Group",
+  "gold_chunk_ids": [
+   [
+    26,
+    158386
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What specific requirements regarding player numbers and eligibility made a certain passing play prohibited?",
+  "reference_answer": "The rule required that five linemen, who were assigned numbers 50 through 79, be positioned at the line of scrimmage, but none of them were designated as eligible receivers.",
+  "gold_article": "1968 NCAA University Division football season",
+  "gold_chunk_ids": [
+   [
+    16,
+    461530
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "How did Jack Clemons' technical contributions aid the crew during the process of atmospheric reentry?",
+  "reference_answer": "He developed procedures that enabled astronauts to monitor the Command Module's navigation computer and allowed for manual control if they needed to override it.",
+  "gold_article": "Jack Clemons",
+  "gold_chunk_ids": [
+   [
+    26,
+    239221
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "Which specific footballer moved from Johor Darul Ta'zim II on January 1, 2017?",
+  "reference_answer": "The player who made that transfer was Gabriel Miguel Guerra.",
+  "gold_article": "2017 PKNS F.C. season",
+  "gold_chunk_ids": [
+   [
+    32,
+    298521
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "How does the topography of the eastern boundary contrast with the features of the southern shoreline?",
+  "reference_answer": "The southern coastline is described as being exposed to the open sea and weather, whereas the eastern side is characterized by a sequence of gently sloping hills.",
+  "gold_article": "Koh Rong",
+  "gold_chunk_ids": [
+   [
+    9,
+    331781
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What specific economic activity allowed Brewton to gain a reputation as a wealthy settlement in previous eras?",
+  "reference_answer": "The town's prosperity was derived from the profits generated by a limited number of timber barons.",
+  "gold_article": "Brewton, Alabama",
+  "gold_chunk_ids": [
+   [
+    2,
+    116869
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "During the March 1968 disturbance, what actions did the prisoners take that resulted in guards being held captive?",
+  "reference_answer": "Seven hundred convicted individuals took control of the facility and held forty guards and prison employees hostage.",
+  "gold_article": "Oregon State Penitentiary",
+  "gold_chunk_ids": [
+   [
+    10,
+    408655
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What legal theory do supporters of SB 6346 utilize to justify taxing millionaires, based on the state's capital gains tax?",
+  "reference_answer": "They argue that the same reasoning used for Washington's capital gains levy supports the taxation of wealthy individuals.",
+  "gold_article": "Millionaires tax (Washington state)",
+  "gold_chunk_ids": [
+   [
+    42,
+    345926
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What was the rationale provided by the musicians for selecting Take Some Home with You as the initial title for Faded Seaside Glamour?",
+  "reference_answer": "The band members were distributing promotional flyers after their concerts, prompting them to use that phrase.",
+  "gold_article": "Faded Seaside Glamour",
+  "gold_chunk_ids": [
+   [
+    9,
+    201039
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "According to the text, what unique capability did Indigo Forms possess that allowed it to significantly reduce printing times?",
+  "reference_answer": "The software could have its forms installed inside Laserjet font cartridges. This meant the system only needed to transmit form data to the printer since the form was already encoded in the cartridge.",
+  "gold_article": "JetForm",
+  "gold_chunk_ids": [
+   [
+    9,
+    289058
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "How does the healing tradition at Shōfuku-ji utilize wooden figures?",
+  "reference_answer": "When a family member is unwell, a doll is taken to their home; after recovery, both the original and a new doll are returned to the temple.",
+  "gold_article": "Shōfuku-ji (Higashimurayama)",
+  "gold_chunk_ids": [
+   [
+    19,
+    18480
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "In what year did this football organization begin competing under the Western Finland Western District designation?",
+  "reference_answer": "The club started playing in the Western Finland Western District during the 2017 season.",
+  "gold_article": "Turun Weikot",
+  "gold_chunk_ids": [
+   [
+    30,
+    4167
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What specific building project created by JLG Architects holds the distinction of being the only LEED Platinum certified commercial structure in North Dakota through 2021?",
+  "reference_answer": "The Gorecki Alumni Center at the University of North Dakota.",
+  "gold_article": "JLG Architects",
+  "gold_chunk_ids": [
+   [
+    20,
+    410585
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What secondary goal does the non-profit organization Toronto Music City have, besides constructing affordable residences for musicians?",
+  "reference_answer": "The organization is tasked with updating and coordinating music education services throughout the Greater Toronto Area.",
+  "gold_article": "Murray Foster",
+  "gold_chunk_ids": [
+   [
+    16,
+    222224
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "How did the 1994 revision expand the criteria for individuals to qualify for the Legion of Honor?",
+  "reference_answer": "The amendment added eligibility for those who had been involved in significant historical occurrences, performed courageous actions, or contributed to the nation's security and independence.",
+  "gold_article": "Mexican Legion of Honor",
+  "gold_chunk_ids": [
+   [
+    33,
+    340517
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What factors prevented the Commission from using the gramophone for fieldwork immediately after its delivery?",
+  "reference_answer": "The Commission was unable to adapt the device for field use, and World War II made it difficult to acquire necessary parts from America or England.",
+  "gold_article": "Irish Folklore Commission",
+  "gold_chunk_ids": [
+   [
+    8,
+    241403
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What specific actions did Ove Høegh-Guldberg take regarding Johann Friedrich Struensee's rule?",
+  "reference_answer": "He was involved in the conspiracy against Struensee in 1771, and he viewed the minister as a revolutionary usurper.",
+  "gold_article": "Ove Høegh-Guldberg",
+  "gold_chunk_ids": [
+   [
+    9,
+    265595
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "Prior to his physical ailment, what specific statistical achievements led media outlets to suggest that the Kansas Jayhawks' quarterback was a contender for the prestigious award?",
+  "reference_answer": "His performance against Duke featured personal bests for both total yards and passing touchdowns.",
+  "gold_article": "2022 Kansas Jayhawks football team",
+  "gold_chunk_ids": [
+   [
+    38,
+    138063
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What special designation did St. Thomas University acquire in 1988 that made it unique among educational institutions within the state of Florida?",
+  "reference_answer": "The university became the only Catholic institution in Florida that was sponsored by a local Archdiocese.",
+  "gold_article": "St. Thomas University (Florida)",
+  "gold_chunk_ids": [
+   [
+    7,
+    38999
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "Which governmental entity supplied the real-time tracking statistics subsequent to April 3, 2020?",
+  "reference_answer": "The federal government provided the live tracker data after the NIH reports concluded.",
+  "gold_article": "Statistics of the COVID-19 pandemic in Pakistan",
+  "gold_chunk_ids": [
+   [
+    38,
+    24177
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "Beyond her role as an evangelist, what specific administrative positions did Elizabeth W. Greenwood hold within the Woman's Christian Temperance Union or related organizations?",
+  "reference_answer": "She served as President of a large Union and held multiple superintendent roles, including those focused on scientific temperance instruction and juvenile work.",
+  "gold_article": "Elizabeth W. Greenwood",
+  "gold_chunk_ids": [
+   [
+    33,
+    258195
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "Name three significant battles that the 2nd Division fought in while serving as part of General Kuroki Tamemoto's First Army during the Russo-Japanese War.",
+  "reference_answer": "The division participated in the Battles of Liaoyang, Shaho, and Mukden.",
+  "gold_article": "2nd Division (Imperial Japanese Army)",
+  "gold_chunk_ids": [
+   [
+    13,
+    454600
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What disagreements caused Robert Altman to terminate his involvement with the movie *Heat*?",
+  "reference_answer": "Altman and Kastner had a conflict regarding the project, which resulted in Altman leaving the production.",
+  "gold_article": "Elliott Kastner",
+  "gold_chunk_ids": [
+   [
+    10,
+    151111
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What specific actions allowed Tōshōin to establish her influence over the Akamatsu clan's territories after she took on the role of guardian?",
+  "reference_answer": "She ensured that all land grants and exemptions within the three provinces were officially marked with her personal seal and signature.",
+  "gold_article": "Tōshōin",
+  "gold_chunk_ids": [
+   [
+    35,
+    171925
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What number of victories did Marcos Ambrose secure with the SBR Falcons between the third and eighth rounds of the V8 Supercar Championship?",
+  "reference_answer": "He obtained five wins during that specific stretch of the competition.",
+  "gold_article": "2003 V8 Supercar season",
+  "gold_chunk_ids": [
+   [
+    16,
+    125652
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What projects were planned for the site after Alain Claeys decided to sell the Poitiers Theater in 2013?",
+  "reference_answer": "The land was intended to be used for a commercial gallery and some residential apartments.",
+  "gold_article": "Alain Claeys",
+  "gold_chunk_ids": [
+   [
+    19,
+    268947
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What historical event necessitated the creation of the three awards whose ribbon colors were used in the design of this commemoration medal?",
+  "reference_answer": "The three awards were instituted as retrospective honors for Boer officers and men who served during the Second Boer War, which occurred between 1899 and 1902.",
+  "gold_article": "Closure Commemoration Medal",
+  "gold_chunk_ids": [
+   [
+    29,
+    32598
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What were the occupations of Neil Marcus's parents?",
+  "reference_answer": "His mother was a storyteller and actress, and his father worked in public relations for CBS and Polaroid while also being an avid photographer.",
+  "gold_article": "Neil Marcus",
+  "gold_chunk_ids": [
+   [
+    27,
+    162103
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "What specific architectural style characterized the design of the refectory at the Paular Monastery, and who was responsible for the initial construction?",
+  "reference_answer": "The refectory was designed in a Moorish style. Construction began in 1390 under orders from Henry II of Castile.",
+  "gold_article": "Monastery of El Paular",
+  "gold_chunk_ids": [
+   [
+    16,
+    171442
+   ]
+  ],
+  "history": []
+ },
+ {
+  "type": "single",
+  "question": "Which specific youth groups are available for students in grades 8 through 12 at the Jacksonville Jewish Center?",
+  "reference_answer": "The youth programming includes United Synagogue Youth (USY) and the Jewish Teen Leadership Institute (JTLI).",
+  "gold_article": "Jacksonville Jewish Center",
+  "gold_chunk_ids": [
+   [
+    38,
+    333575
+   ]
+  ],
+  "history": []
+ }
+]

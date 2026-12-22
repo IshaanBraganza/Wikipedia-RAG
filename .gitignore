@@ -4,3 +4,4 @@
 .DS_Store
 outfile.txt
 __pycache__/
+/testing pipeline/cosine sim/chunks
