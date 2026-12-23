@@ -1,626 +1,3314 @@
 [
  {
   "type": "single",
-  "question": "What specific characteristics describe the comb scales found on the abdomen of Aedes triseriatus larvae?",
-  "reference_answer": "The scales are organized in a single, irregular line, and each one features a blunt spine that is uniformly fringed with short spinules.",
-  "gold_article": "Aedes triseriatus",
-  "gold_chunk_ids": [
-   [
-    19,
-    446193
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What types of advanced degrees did Boyd earn after completing her undergraduate studies?",
-  "reference_answer": "She obtained two master's degrees: one focused on early childhood education and the other in social work.",
-  "gold_article": "Merle Kodo Boyd",
-  "gold_chunk_ids": [
-   [
-    17,
-    423025
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What athletic activities did James Henry Aloysius Ryan participate in while he was a student, besides his involvement with the cricket team?",
-  "reference_answer": "He played both association football and field hockey during his time at school.",
-  "gold_article": "James Ryan (cricketer)",
-  "gold_chunk_ids": [
-   [
-    28,
-    141232
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What two main components make up the body of *Hasarius cheliceroides*?",
-  "reference_answer": "The spider's body is composed of an oval cephalothorax and a longer abdomen.",
-  "gold_article": "Hasarius cheliceroides",
-  "gold_chunk_ids": [
-   [
-    33,
-    2449
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "In 2010, what placement did the driver achieve during his initial race at Daytona International Speedway?",
-  "reference_answer": "He secured a ninth-place finish in the season opening event.",
-  "gold_article": "Donnie Neuenberger",
+  "question": "What incident required the remaining members of the Danish cycling squad to finish the Olympic time trial despite having fewer than four participants?",
+  "reference_answer": "One member of the group became incapacitated by excessive heat during the first lap, which meant the other cyclists had to complete the race so the team would not be disqualified.",
+  "gold_article": "Knud Enemark Jensen",
   "gold_chunk_ids": [
    [
     10,
-    180904
+    434754
    ]
-  ],
-  "history": []
+  ]
  },
  {
   "type": "single",
-  "question": "What specific event caused the death of the respected lawyer Raúl de Los Reyes and his youngest daughter?",
-  "reference_answer": "The demise was caused by a vehicle ambush carried out by Police chief Fernándo Gomez Miranda.",
-  "gold_article": "Nada personal (1996 TV series)",
-  "gold_chunk_ids": [
-   [
-    9,
-    202231
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "Based on the provided data, what is the difference between the median earnings reported for men and the median earnings reported for women in this community?",
-  "reference_answer": "The median income for males was $32,038, while the median income for females was $28,769.",
-  "gold_article": "Amenia (town), New York",
-  "gold_chunk_ids": [
-   [
-    3,
-    179347
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What is the established viewpoint of Sikhism concerning the practice of animal sacrifice for religious purposes?",
-  "reference_answer": "Sikhism does not endorse the notion of slaughtering creatures to placate a deity. Furthermore, Guru Gobind Singh prohibited the consumption of any meat obtained through such rituals.",
-  "gold_article": "Hinduism and Sikhism",
-  "gold_chunk_ids": [
-   [
-    11,
-    61682
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "In the study of classical rhetoric, what specific additions did M. Aemilio Porto and Francisci Porti provide to the volume of Aristotle's *Artis rhetoricae*?",
-  "reference_answer": "M. Aemilio Porto enhanced the text with a new interpretation, while Francisci Porti included continuous Latin commentaries.",
-  "gold_article": "Franciscus Portus",
-  "gold_chunk_ids": [
-   [
-    31,
-    483236
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What event led to Zaur being labeled an outlaw by the governing powers?",
-  "reference_answer": "He killed a military officer from the Russian forces while defending a soldier who was being mistreated.",
-  "gold_article": "Abrek Zaur",
-  "gold_chunk_ids": [
-   [
-    31,
-    146367
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What specific local celebrations are organized to generate funds for the upkeep of the community building in Abbotsley?",
-  "reference_answer": "The residents hold an annual Feast Week and a Scarecrow Festival.",
-  "gold_article": "Abbotsley",
-  "gold_chunk_ids": [
-   [
-    8,
-    426798
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "Why do the labial consonants represent a deviation from the typical palatalization pattern in the language?",
-  "reference_answer": "The labial sounds are considered an exception because they have lost their forms that were originally palatalized.",
-  "gold_article": "Scottish Gaelic phonology and orthography",
-  "gold_chunk_ids": [
-   [
-    19,
-    434137
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "According to Leif Johnson's review, what specific trait did the game exhibit regarding its ability to incorporate external influences?",
-  "reference_answer": "The reviewer praised the game for having a unique personality and successfully absorbing different influences without being derivative.",
-  "gold_article": "Star Traders: Frontiers",
-  "gold_chunk_ids": [
-   [
-    38,
-    322839
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What events cause the character Mr. Moffatt's business to decline after he returns from his trip to London?",
-  "reference_answer": "His wife is hospitalized and subsequently dies, his daughter leaves for Adelaide, and he is unable to sell the painting.",
-  "gold_article": "Chester Francis Cobb",
-  "gold_chunk_ids": [
-   [
-    39,
-    171524
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "Regarding Tuamarina's demographics, what was the total population recorded in 2023, and how did that number change since the 2018 count?",
-  "reference_answer": "The area had 1,341 inhabitants in 2023, which marked an increase of 78 people from the previous census.",
-  "gold_article": "Tuamarina",
-  "gold_chunk_ids": [
-   [
-    18,
-    150080
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "On what specific date did Susan Irvine pass away?",
-  "reference_answer": "Susan died on September 6, 2019.",
-  "gold_article": "Susan Irvine",
-  "gold_chunk_ids": [
-   [
-    29,
-    229961
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "When an NHL team fails to secure a specific top draft choice because the player was not signed, what type of selection is granted in the following year's draft?",
-  "reference_answer": "The organization receives a compensatory pick that holds the same numerical ranking as the unsigned first-round selection, but it is awarded during the second round.",
-  "gold_article": "NHL entry draft",
-  "gold_chunk_ids": [
-   [
-    5,
-    258529
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What events allowed Jacquelyn McKeever to move from teaching to performing in operatic roles?",
-  "reference_answer": "A music director heard her singing while she was in a local church choir and invited her to a summer vocal workshop, which led to invitations to perform at the Paper Mill Playhouse.",
-  "gold_article": "Jackie McKeever",
-  "gold_chunk_ids": [
-   [
-    25,
-    471700
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "Which two individuals were involved in directing the live performance that was shown on SVT during the band's first television appearance?",
-  "reference_answer": "Stefan Jarl and Jan Lindqvist directed the live performance.",
-  "gold_article": "Lea Riders Group",
-  "gold_chunk_ids": [
-   [
-    26,
-    158386
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What specific requirements regarding player numbers and eligibility made a certain passing play prohibited?",
-  "reference_answer": "The rule required that five linemen, who were assigned numbers 50 through 79, be positioned at the line of scrimmage, but none of them were designated as eligible receivers.",
-  "gold_article": "1968 NCAA University Division football season",
-  "gold_chunk_ids": [
-   [
-    16,
-    461530
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "How did Jack Clemons' technical contributions aid the crew during the process of atmospheric reentry?",
-  "reference_answer": "He developed procedures that enabled astronauts to monitor the Command Module's navigation computer and allowed for manual control if they needed to override it.",
-  "gold_article": "Jack Clemons",
-  "gold_chunk_ids": [
-   [
-    26,
-    239221
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "Which specific footballer moved from Johor Darul Ta'zim II on January 1, 2017?",
-  "reference_answer": "The player who made that transfer was Gabriel Miguel Guerra.",
-  "gold_article": "2017 PKNS F.C. season",
+  "question": "What cumulative sum of funds did American agencies allocate to Bolivia during the fiscal years 1963 through 1965?",
+  "reference_answer": "The total amount of money spent by the United States in that period was $1,170,083.",
+  "gold_article": "1964 Bolivian coup d'état",
   "gold_chunk_ids": [
    [
     32,
-    298521
+    85427
    ]
-  ],
-  "history": []
+  ]
  },
  {
   "type": "single",
-  "question": "How does the topography of the eastern boundary contrast with the features of the southern shoreline?",
-  "reference_answer": "The southern coastline is described as being exposed to the open sea and weather, whereas the eastern side is characterized by a sequence of gently sloping hills.",
-  "gold_article": "Koh Rong",
+  "question": "On what specific date did Rebecca Leslie secure her initial agreement with the PWHL Ottawa squad?",
+  "reference_answer": "She signed a one-year contract with the team on June 24, 2024.",
+  "gold_article": "Rebecca Leslie",
   "gold_chunk_ids": [
    [
-    9,
-    331781
+    36,
+    148643
    ]
-  ],
-  "history": []
+  ]
  },
  {
   "type": "single",
-  "question": "What specific economic activity allowed Brewton to gain a reputation as a wealthy settlement in previous eras?",
-  "reference_answer": "The town's prosperity was derived from the profits generated by a limited number of timber barons.",
-  "gold_article": "Brewton, Alabama",
-  "gold_chunk_ids": [
-   [
-    2,
-    116869
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "During the March 1968 disturbance, what actions did the prisoners take that resulted in guards being held captive?",
-  "reference_answer": "Seven hundred convicted individuals took control of the facility and held forty guards and prison employees hostage.",
-  "gold_article": "Oregon State Penitentiary",
-  "gold_chunk_ids": [
-   [
-    10,
-    408655
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What legal theory do supporters of SB 6346 utilize to justify taxing millionaires, based on the state's capital gains tax?",
-  "reference_answer": "They argue that the same reasoning used for Washington's capital gains levy supports the taxation of wealthy individuals.",
-  "gold_article": "Millionaires tax (Washington state)",
-  "gold_chunk_ids": [
-   [
-    42,
-    345926
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What was the rationale provided by the musicians for selecting Take Some Home with You as the initial title for Faded Seaside Glamour?",
-  "reference_answer": "The band members were distributing promotional flyers after their concerts, prompting them to use that phrase.",
-  "gold_article": "Faded Seaside Glamour",
-  "gold_chunk_ids": [
-   [
-    9,
-    201039
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "According to the text, what unique capability did Indigo Forms possess that allowed it to significantly reduce printing times?",
-  "reference_answer": "The software could have its forms installed inside Laserjet font cartridges. This meant the system only needed to transmit form data to the printer since the form was already encoded in the cartridge.",
-  "gold_article": "JetForm",
-  "gold_chunk_ids": [
-   [
-    9,
-    289058
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "How does the healing tradition at Shōfuku-ji utilize wooden figures?",
-  "reference_answer": "When a family member is unwell, a doll is taken to their home; after recovery, both the original and a new doll are returned to the temple.",
-  "gold_article": "Shōfuku-ji (Higashimurayama)",
-  "gold_chunk_ids": [
-   [
-    19,
-    18480
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "In what year did this football organization begin competing under the Western Finland Western District designation?",
-  "reference_answer": "The club started playing in the Western Finland Western District during the 2017 season.",
-  "gold_article": "Turun Weikot",
-  "gold_chunk_ids": [
-   [
-    30,
-    4167
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What specific building project created by JLG Architects holds the distinction of being the only LEED Platinum certified commercial structure in North Dakota through 2021?",
-  "reference_answer": "The Gorecki Alumni Center at the University of North Dakota.",
-  "gold_article": "JLG Architects",
+  "question": "What type of legal practice has Chris Clifford been recognized for, earning him the title of Best Lawyer in Canada since 2015?",
+  "reference_answer": "He specializes in personal injury litigation and has consistently ranked as one of the top injury lawyers in Canada.",
+  "gold_article": "Chris Clifford",
   "gold_chunk_ids": [
    [
     20,
-    410585
+    150212
    ]
-  ],
-  "history": []
+  ]
  },
  {
   "type": "single",
-  "question": "What secondary goal does the non-profit organization Toronto Music City have, besides constructing affordable residences for musicians?",
-  "reference_answer": "The organization is tasked with updating and coordinating music education services throughout the Greater Toronto Area.",
-  "gold_article": "Murray Foster",
+  "question": "What remarkable shooting statistics did Taylor display while helping Oregon win the 2007 Pac-10 Tournament Championship?",
+  "reference_answer": "He scored 32 points, successfully making every field goal he attempted, and achieved a perfect record from beyond the arc.",
+  "gold_article": "Bryce Taylor (basketball)",
   "gold_chunk_ids": [
    [
-    16,
-    222224
+    14,
+    122534
    ]
-  ],
-  "history": []
+  ]
  },
  {
   "type": "single",
-  "question": "How did the 1994 revision expand the criteria for individuals to qualify for the Legion of Honor?",
-  "reference_answer": "The amendment added eligibility for those who had been involved in significant historical occurrences, performed courageous actions, or contributed to the nation's security and independence.",
-  "gold_article": "Mexican Legion of Honor",
-  "gold_chunk_ids": [
-   [
-    33,
-    340517
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What factors prevented the Commission from using the gramophone for fieldwork immediately after its delivery?",
-  "reference_answer": "The Commission was unable to adapt the device for field use, and World War II made it difficult to acquire necessary parts from America or England.",
-  "gold_article": "Irish Folklore Commission",
-  "gold_chunk_ids": [
-   [
-    8,
-    241403
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What specific actions did Ove Høegh-Guldberg take regarding Johann Friedrich Struensee's rule?",
-  "reference_answer": "He was involved in the conspiracy against Struensee in 1771, and he viewed the minister as a revolutionary usurper.",
-  "gold_article": "Ove Høegh-Guldberg",
-  "gold_chunk_ids": [
-   [
-    9,
-    265595
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "Prior to his physical ailment, what specific statistical achievements led media outlets to suggest that the Kansas Jayhawks' quarterback was a contender for the prestigious award?",
-  "reference_answer": "His performance against Duke featured personal bests for both total yards and passing touchdowns.",
-  "gold_article": "2022 Kansas Jayhawks football team",
-  "gold_chunk_ids": [
-   [
-    38,
-    138063
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What special designation did St. Thomas University acquire in 1988 that made it unique among educational institutions within the state of Florida?",
-  "reference_answer": "The university became the only Catholic institution in Florida that was sponsored by a local Archdiocese.",
-  "gold_article": "St. Thomas University (Florida)",
-  "gold_chunk_ids": [
-   [
-    7,
-    38999
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "Which governmental entity supplied the real-time tracking statistics subsequent to April 3, 2020?",
-  "reference_answer": "The federal government provided the live tracker data after the NIH reports concluded.",
-  "gold_article": "Statistics of the COVID-19 pandemic in Pakistan",
-  "gold_chunk_ids": [
-   [
-    38,
-    24177
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "Beyond her role as an evangelist, what specific administrative positions did Elizabeth W. Greenwood hold within the Woman's Christian Temperance Union or related organizations?",
-  "reference_answer": "She served as President of a large Union and held multiple superintendent roles, including those focused on scientific temperance instruction and juvenile work.",
-  "gold_article": "Elizabeth W. Greenwood",
-  "gold_chunk_ids": [
-   [
-    33,
-    258195
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "Name three significant battles that the 2nd Division fought in while serving as part of General Kuroki Tamemoto's First Army during the Russo-Japanese War.",
-  "reference_answer": "The division participated in the Battles of Liaoyang, Shaho, and Mukden.",
-  "gold_article": "2nd Division (Imperial Japanese Army)",
-  "gold_chunk_ids": [
-   [
-    13,
-    454600
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What disagreements caused Robert Altman to terminate his involvement with the movie *Heat*?",
-  "reference_answer": "Altman and Kastner had a conflict regarding the project, which resulted in Altman leaving the production.",
-  "gold_article": "Elliott Kastner",
-  "gold_chunk_ids": [
-   [
-    10,
-    151111
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What specific actions allowed Tōshōin to establish her influence over the Akamatsu clan's territories after she took on the role of guardian?",
-  "reference_answer": "She ensured that all land grants and exemptions within the three provinces were officially marked with her personal seal and signature.",
-  "gold_article": "Tōshōin",
-  "gold_chunk_ids": [
-   [
-    35,
-    171925
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What number of victories did Marcos Ambrose secure with the SBR Falcons between the third and eighth rounds of the V8 Supercar Championship?",
-  "reference_answer": "He obtained five wins during that specific stretch of the competition.",
-  "gold_article": "2003 V8 Supercar season",
-  "gold_chunk_ids": [
-   [
-    16,
-    125652
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What projects were planned for the site after Alain Claeys decided to sell the Poitiers Theater in 2013?",
-  "reference_answer": "The land was intended to be used for a commercial gallery and some residential apartments.",
-  "gold_article": "Alain Claeys",
-  "gold_chunk_ids": [
-   [
-    19,
-    268947
-   ]
-  ],
-  "history": []
- },
- {
-  "type": "single",
-  "question": "What historical event necessitated the creation of the three awards whose ribbon colors were used in the design of this commemoration medal?",
-  "reference_answer": "The three awards were instituted as retrospective honors for Boer officers and men who served during the Second Boer War, which occurred between 1899 and 1902.",
-  "gold_article": "Closure Commemoration Medal",
+  "question": "What real-life event, specifically a drug scandal involving a former Toronto mayor, inspired the comedy film Filth City in which Pat Thornton appeared?",
+  "reference_answer": "The movie was loosely based on the drug scandal surrounding Rob Ford, who was a former mayor of Toronto.",
+  "gold_article": "Pat Thornton",
   "gold_chunk_ids": [
    [
     29,
-    32598
+    424350
    ]
-  ],
-  "history": []
+  ]
  },
  {
   "type": "single",
-  "question": "What were the occupations of Neil Marcus's parents?",
-  "reference_answer": "His mother was a storyteller and actress, and his father worked in public relations for CBS and Polaroid while also being an avid photographer.",
-  "gold_article": "Neil Marcus",
+  "question": "What are the three primary areas of concentration for the Jessie Ball duPont Fund?",
+  "reference_answer": "The Fund focuses on increasing fair access to opportunities, building stronger communities through placemaking, and achieving positive results through investment.",
+  "gold_article": "Jessie Ball duPont Fund",
   "gold_chunk_ids": [
    [
-    27,
-    162103
+    20,
+    78578
    ]
-  ],
-  "history": []
+  ]
  },
  {
   "type": "single",
-  "question": "What specific architectural style characterized the design of the refectory at the Paular Monastery, and who was responsible for the initial construction?",
-  "reference_answer": "The refectory was designed in a Moorish style. Construction began in 1390 under orders from Henry II of Castile.",
-  "gold_article": "Monastery of El Paular",
+  "question": "What minor league club did Iván Aaron Herrera begin the 2019 campaign with before his promotion in July?",
+  "reference_answer": "He started the 2019 season with the Peoria Chiefs, who played in the Single-A Midwest League.",
+  "gold_article": "Iván Herrera",
+  "gold_chunk_ids": [
+   [
+    36,
+    247168
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What legal issue caused Bernie Morris to be out of action before the current season?",
+  "reference_answer": "He was held for nearly a year at Alcatraz after being detained in the United States concerning alleged draft evasion.",
+  "gold_article": "1920–21 PCHA season",
+  "gold_chunk_ids": [
+   [
+    12,
+    81895
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Identify the club that finished seventh in the league standings and state its city of origin.",
+  "reference_answer": "The team is Fgura United, and its home city is Fgura.",
+  "gold_article": "2018–19 Maltese Second Division",
+  "gold_chunk_ids": [
+   [
+    34,
+    195336
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Concerning the Gliwicki Rower Miejski system in 2022, what was the count of specialized delivery bicycles and how many units were designed for two riders?",
+  "reference_answer": "The fleet included five cargo bikes and two tandem bicycles.",
+  "gold_article": "Gliwicki Rower Miejski",
+  "gold_chunk_ids": [
+   [
+    41,
+    256417
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific animals has this dog trainer's team been instructed to locate while working in the Kimberley region of Western Australia?",
+  "reference_answer": "The dogs have been trained to find cats and foxes in that area.",
+  "gold_article": "Steve Austin (dog trainer)",
+  "gold_chunk_ids": [
+   [
+    25,
+    117514
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific types of locations are featured in the missions undertaken by the Steel Divers?",
+  "reference_answer": "The divers navigate environments such as jungle settings and Arctic regions while attempting to neutralize the threat.",
+  "gold_article": "Steel Diver",
+  "gold_chunk_ids": [
+   [
+    22,
+    418748
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific vascular incident is identified as the most common reason for blood to enter the subarachnoid space?",
+  "reference_answer": "A ruptured cerebral aneurysm is cited as the most frequent cause of hemorrhage into the subarachnoid space.",
+  "gold_article": "Xanthochromia",
+  "gold_chunk_ids": [
+   [
+    11,
+    324675
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "In the Japanese adventure film, what critical details did Ryo learn about his doppelgänger, Ryu, from the establishment's proprietor?",
+  "reference_answer": "Ryo learned that his alternate self, Ryu, was a skilled magician who had perished in a failed magic performance and was never located.",
+  "gold_article": "Colours of Wind",
+  "gold_chunk_ids": [
+   [
+    34,
+    242785
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific scientific disciplines are central to Professor Odeku's professional research focus?",
+  "reference_answer": "Her areas of study include pharmaceutics, drug delivery systems, polymer science, and pharmaceutical technology.",
+  "gold_article": "Oluwatoyin A. Odeku",
+  "gold_chunk_ids": [
+   [
+    42,
+    343902
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which individual assumed the role of Director of Programming for the Whistler Film Festival starting in 2024?",
+  "reference_answer": "Robin Smith took over the directorship from Paul Gratton, who served until 2023.",
+  "gold_article": "Whistler Film Festival",
+  "gold_chunk_ids": [
+   [
+    23,
+    450150
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific reorganization did the U.S. Army implement regarding the Philippine Division after the liberation?",
+  "reference_answer": "The U.S. Army established new Philippine Scout units, which reconstituted the former Philippine Division as the 12th Infantry Division.",
+  "gold_article": "Philippine Scouts",
+  "gold_chunk_ids": [
+   [
+    2,
+    360346
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "In boxing, what specific sequence of judging results leads to an official split draw outcome?",
+  "reference_answer": "A split draw occurs when one judge scores for a particular competitor, a second judge scores for the opposing fighter, and the third judge scores the contest as a tie.",
+  "gold_article": "Split decision",
+  "gold_chunk_ids": [
+   [
+    10,
+    415301
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What actions did Hans Staden perform that convinced the Tupinambá people to allow him to remain among them?",
+  "reference_answer": "He acted as a translator between the indigenous community and European traders, and he also foretold an attack by another tribe.",
+  "gold_article": "Hans Staden",
+  "gold_chunk_ids": [
+   [
+    7,
+    189463
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What are the various proposed explanations for the linguistic roots of the schlemiel concept?",
+  "reference_answer": "The term may come from a Hebrew word meaning 'useless,' or it could be derived from an Israelite chieftain named Shelumiel. A third theory suggests the name originated from words that translate to 'God is my salvation.'",
+  "gold_article": "Schlemiel",
+  "gold_chunk_ids": [
+   [
+    17,
+    48212
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "According to the 2010 census, what proportion of Ogema's households consisted of only one person?",
+  "reference_answer": "Twenty-eight point eight percent of all households were composed of individuals.",
+  "gold_article": "Ogema, Minnesota",
+  "gold_chunk_ids": [
+   [
+    2,
+    184463
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What distinct types of ubiquitin modification on PCNA determine whether the cell utilizes the specialized bypass mechanism or the homologous recombination machinery during repair?",
+  "reference_answer": "Mono-ubiquitin at lysine 164 activates the translesion synthesis pathway, while a non-canonical lysine-63-linked poly-ubiquitin chain is thought to activate the template switch pathway.",
+  "gold_article": "Proliferating cell nuclear antigen",
+  "gold_chunk_ids": [
+   [
+    11,
+    455253
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What is the nature of the legendary beast that the characters are searching for during their voyage?",
+  "reference_answer": "The mythical entity they seek is called \"The Snark,\" and its meaning varies among the participants.",
+  "gold_article": "The Hunting of the Snark (musical)",
+  "gold_chunk_ids": [
+   [
+    14,
+    121255
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What was the peak chart ranking achieved by the single titled \"Dear John\"?",
+  "reference_answer": "The song reached a peak position of 48 in the UK charts.",
+  "gold_article": "Eddi Reader",
+  "gold_chunk_ids": [
+   [
+    8,
+    251914
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "To what specific military unit does the History Service Battery trace its lineage?",
+  "reference_answer": "The History Service Battery traces its origins to Battery A, First Battalion of California Heavy Artillery.",
+  "gold_article": "143rd Field Artillery Regiment",
+  "gold_chunk_ids": [
+   [
+    20,
+    280168
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What makes the wooden structure located above Changuimun notable when compared to the other gates classified as the \"Four Small Gates\"?",
+  "reference_answer": "The gatehouse at Changuimun is currently the oldest among all the structures belonging to the \"Four Small Gates\" in the Fortress Wall of Seoul.",
+  "gold_article": "Changuimun",
+  "gold_chunk_ids": [
+   [
+    26,
+    127089
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which specific military and international conflicts did Eduardo D. Lingao cover during his tenure with ABS-CBN?",
+  "reference_answer": "He reported on local clashes involving rebel groups in Mindanao, as well as the wars occurring in Iraq and Afghanistan.",
+  "gold_article": "Ed Lingao",
+  "gold_chunk_ids": [
+   [
+    36,
+    481506
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific military formations were included in the group of volunteers that traveled south from the city?",
+  "reference_answer": "The traveling contingent consisted of the 43rd and 44th Infantry Regiments, the Katerynoslav volunteer squad, and the 7th Cavalry Novorossiysk Regiment.",
+  "gold_article": "Katerynoslav March",
+  "gold_chunk_ids": [
+   [
+    36,
+    472356
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "How did Odete react to her husband after he finally managed to win her affection?",
+  "reference_answer": "She was repulsed by what she perceived as a deficiency in his social breeding.",
+  "gold_article": "Fado Alexandrino",
   "gold_chunk_ids": [
    [
     16,
-    171442
+    419390
    ]
-  ],
-  "history": []
+  ]
  },
  {
   "type": "single",
-  "question": "Which specific youth groups are available for students in grades 8 through 12 at the Jacksonville Jewish Center?",
-  "reference_answer": "The youth programming includes United Synagogue Youth (USY) and the Jewish Teen Leadership Institute (JTLI).",
-  "gold_article": "Jacksonville Jewish Center",
+  "question": "What outcome did Raymond Blanchet experience in the 2014 Quebec election after his time as a minister for the Parti Québécois?",
+  "reference_answer": "He was defeated by André Lamontagne, who represented the Coalition Avenir Québec.",
+  "gold_article": "Yves-François Blanchet",
+  "gold_chunk_ids": [
+   [
+    19,
+    303523
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific role did Asa Somers play in the U.S. national tour of Next to Normal, and what was his name in that production?",
+  "reference_answer": "He originated the character Dan in the U.S. national tour cast.",
+  "gold_article": "Asa Somers",
+  "gold_chunk_ids": [
+   [
+    23,
+    375222
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What type of broadcast media was the 'Rollie TV' comedy sketch on which it debuted in 1993, before it was adapted for radio?",
+  "reference_answer": "The skit originally aired on Color TV. This was a cable television program produced by Jim Toth and Jeffery C. Johnson in Chicago.",
+  "gold_article": "Rollie Fingers",
+  "gold_chunk_ids": [
+   [
+    2,
+    488632
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific role did Field hold within the United States Army during the beginning stages of the Iraq War?",
+  "reference_answer": "Field served as an operational planner in the Third Army while involved with Australia's Operation Falconer and the United States' Operation Iraqi Freedom.",
+  "gold_article": "Chris Field (general)",
+  "gold_chunk_ids": [
+   [
+    35,
+    382397
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What three elements are included in the composite system that models the complete communication process?",
+  "reference_answer": "The system consists of Alice's classical input, the quantum system being transmitted, and Bob's classical output.",
+  "gold_article": "Holevo's theorem",
+  "gold_chunk_ids": [
+   [
+    12,
+    844
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What is the true given name of the woman who was pretending to be Dorothy?",
+  "reference_answer": "Her real name is Gretchen McIntyre.",
+  "gold_article": "Down Will Come Baby",
+  "gold_chunk_ids": [
+   [
+    11,
+    139704
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific geographical indicators confirm that 'McAndrew's Hymn' utilizes a local manner of speaking?",
+  "reference_answer": "The poem mentions several places such as Maryhill and Parkhead, which are locations that McAndrew knew during his youth.",
+  "gold_article": "McAndrew's Hymn",
+  "gold_chunk_ids": [
+   [
+    33,
+    245316
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "According to the provided results, which athlete achieved the highest cumulative score in the Girls' heptathlon?",
+  "reference_answer": "María Vicente set the record for the Girls' heptathlon with a total of 6221 points.",
+  "gold_article": "2018 European Athletics U18 Championships",
+  "gold_chunk_ids": [
+   [
+    34,
+    151173
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific areas of study does Maria Luise Schulten concentrate on in her professional research?",
+  "reference_answer": "Her academic focus involves empirical studies conducted in classrooms, as well as the psychological and sociological elements related to music teaching and assessment.",
+  "gold_article": "Maria Luise Schulten",
+  "gold_chunk_ids": [
+   [
+    37,
+    110931
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific symbolic elements are incorporated into the design of the windows on the synagogue building?",
+  "reference_answer": "One type of window is stained glass, shaped like the Star of David and themed around Jewish festivals. The other type is a clear glass window featuring an inverted arch that echoes the form of the ancient menorah.",
+  "gold_article": "Torah Temimah Primary School",
+  "gold_chunk_ids": [
+   [
+    18,
+    2477
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which nation was represented by the squad managed by Mr Falize, who held the position of president for the French Committee of the Belgian Football Association?",
+  "reference_answer": "This group represented Belgium.",
+  "gold_article": "Journées du Poilu Sportif",
+  "gold_chunk_ids": [
+   [
+    40,
+    385040
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What circumstances required the composer to create this music?",
+  "reference_answer": "The instrument was not popular at the time, forcing Telemann to compose with imagination in order to attract customers.",
+  "gold_article": "12 Fantasias for Viola da Gamba (Telemann)",
+  "gold_chunk_ids": [
+   [
+    33,
+    41195
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific professional commitment caused Tim Burton to hand over the directorial duties of *Cabin Boy* to Adam Resnick?",
+  "reference_answer": "Burton received an offer to direct the movie *Ed Wood*, which prompted him to leave his involvement with *Cabin Boy*.",
+  "gold_article": "Skellington Productions",
+  "gold_chunk_ids": [
+   [
+    19,
+    75515
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific need motivated Bassam Jalgha to start developing the Roadie Tuner?",
+  "reference_answer": "He wanted a simpler and faster method for tuning his twelve-stringed instrument.",
+  "gold_article": "Roadie Tuner",
+  "gold_chunk_ids": [
+   [
+    34,
+    213058
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What particular family unit was the subject of the novel The Friday Gospels?",
+  "reference_answer": "The narrative centered on a Lancastrian family who were welcoming their son back after a two-year mission.",
+  "gold_article": "Jenn Ashworth",
+  "gold_chunk_ids": [
+   [
+    22,
+    324030
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What two types of hinged leg joints rely on hydraulic compression as their primary means of extension in most arachnids?",
+  "reference_answer": "The femur–patella joint and the tibia–metatarsus joints utilize this mechanism for limb extension.",
+  "gold_article": "Arachnid locomotion",
+  "gold_chunk_ids": [
+   [
+    37,
+    289838
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What societal judgment does the collection \"Character Recognition\" challenge by focusing on the artist's facial features?",
+  "reference_answer": "The series challenges the notion that she or Black people are judged solely based on their skin color rather than being assessed by their true character.",
+  "gold_article": "Myra Greene",
+  "gold_chunk_ids": [
+   [
+    31,
+    35250
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What executive titles did Pittman hold at AOL Time Warner before he left the organization in 2002?",
+  "reference_answer": "He served as Co-COO and eventually became the Chief Operating Officer of the combined entity.",
+  "gold_article": "Robert Pittman (media executive)",
+  "gold_chunk_ids": [
+   [
+    18,
+    357931
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific audio recording was issued in 2010 under the label Rhizomatique?",
+  "reference_answer": "The title of the recording is ARTIFICATION.",
+  "gold_article": "Pavel Zhagun",
+  "gold_chunk_ids": [
+   [
+    25,
+    29088
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific issues did Tom Breihan point out regarding the quality of the band's record, even while acknowledging its good production and songwriting?",
+  "reference_answer": "Breihan stated that the album had aged badly, and he criticized the amount of samples used throughout as well as Manson's vocals.",
+  "gold_article": "Portrait of an American Family",
+  "gold_chunk_ids": [
+   [
+    3,
+    291899
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What account did Kirsa provide to a passerby concerning the reason for the injuries on her face?",
+  "reference_answer": "She informed the witness that the damage had occurred when she fell from her horse.",
+  "gold_article": "Disappearance of Kirsa Jensen",
+  "gold_chunk_ids": [
+   [
+    17,
+    211558
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "In the air rifle discipline, what were the final rankings of Rex Liu and Emily Yang?",
+  "reference_answer": "Rex Liu achieved a fifth-place ranking in his event, and Emily Yang secured a fourth-place ranking.",
+  "gold_article": "Canada at the 2025 Junior Pan American Games",
+  "gold_chunk_ids": [
+   [
+    41,
+    469360
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What factors caused the type of enslaved person in the Middle Eastern trade to transition from white girls to women from Africa and Asia starting around the middle of the 1800s?",
+  "reference_answer": "The availability of white girls became increasingly rare after the mid-19th century, leading to a gradual replacement by light-skinned women originating from Africa and Asia.",
+  "gold_article": "Black Sea slave trade",
+  "gold_chunk_ids": [
+   [
+    35,
+    117420
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific political statement led to the termination of Gerrit Jan van Heuven Goedhart's position at De Telegraaf?",
+  "reference_answer": "He refused to print a piece that described the newly elected German leader Adolf Hitler as a great statesman.",
+  "gold_article": "Gerrit Jan van Heuven Goedhart",
+  "gold_chunk_ids": [
+   [
+    21,
+    26802
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Following the 1762 transaction involving King Louis XV, which noble assumed the designation of Count of Armainvilliers?",
+  "reference_answer": "The Count of Eu took the title after the exchange.",
+  "gold_article": "Château d'Armainvilliers",
+  "gold_chunk_ids": [
+   [
+    40,
+    424878
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "In what calendar year did the author release two separate articles focusing on East Harlem within the publication *L'Architecture d'aujourd'hui*?",
+  "reference_answer": "The author released these two pieces in 1971.",
+  "gold_article": "Roger Katan",
+  "gold_chunk_ids": [
+   [
+    28,
+    236422
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific accomplishment allowed Serme to reach the World No. 2 position in the PSA Women's World Rankings during February 2017?",
+  "reference_answer": "Her victory at the J.P. Morgan Tournament of Champions, which was her second consecutive win, caused her rank to increase two places.",
+  "gold_article": "Camille Serme",
+  "gold_chunk_ids": [
+   [
+    19,
+    394616
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What core message did the instructor convey about living a meaningful life, according to his statements in UB Honors Today?",
+  "reference_answer": "He advised students to strive for integrity, maintain stable and loving relationships, and actively participate in improving their local community.",
+  "gold_article": "Claude E. Welch Jr.",
+  "gold_chunk_ids": [
+   [
+    32,
+    27184
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Before beginning his career in Irish theater, what specific profession did Jimmy O'Dea train for while he was apprenticed in Scotland?",
+  "reference_answer": "He qualified as an optician after training with an optician in Edinburgh.",
+  "gold_article": "Jimmy O'Dea",
+  "gold_chunk_ids": [
+   [
+    3,
+    204953
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "In what year did the United States Army acquire the local municipal airport, making it a sub-base of Thermal Army Airfield?",
+  "reference_answer": "The U.S. military acquired the airport in 1942.",
+  "gold_article": "Rice, California",
+  "gold_chunk_ids": [
+   [
+    8,
+    113316
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which professional sports organization drafted David Williams, and what was his selection number?",
+  "reference_answer": "He was chosen in the first round of the 1989 NFL draft by the Houston Oilers.",
+  "gold_article": "David Williams (offensive lineman)",
+  "gold_chunk_ids": [
+   [
+    15,
+    219754
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What was the duration of the original stage production before its televised version was created?",
+  "reference_answer": "The initial stage performance lasted nine hours and traveled globally for a period of four years.",
+  "gold_article": "The Mahabharata (1989 film)",
+  "gold_chunk_ids": [
+   [
+    14,
+    299107
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What types of food, other than nectar and tree sap, does the Saint Francis's satyr consume as an adult?",
+  "reference_answer": "The butterfly is known to eat dung, pollen, and spoiled fruit. It is also attracted to sodium, which causes it to be drawn to human sweat.",
+  "gold_article": "Saint Francis's satyr",
+  "gold_chunk_ids": [
+   [
+    6,
+    245931
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which two specific radio outlets mentioned in the text exclusively broadcast their programming using Arabic?",
+  "reference_answer": "Al Nassour TV and Al Nassour 24 TV are the stations that only transmit in Arabic.",
+  "gold_article": "Mass media in Chad",
+  "gold_chunk_ids": [
+   [
+    20,
+    443494
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What economic reason caused the Breton agricultural laborers to seek a selling location in Britain rather than remaining in France?",
+  "reference_answer": "The Onion Johnnies discovered that the British market provided them with a more profitable opportunity compared to the conditions in France.",
+  "gold_article": "Onion Johnny",
+  "gold_chunk_ids": [
+   [
+    5,
+    453024
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "In the 2014 municipal election, which candidate for Ward 1 received the greatest number of votes?",
+  "reference_answer": "Michael van Holst received the most votes in Ward 1 with 3,042 votes.",
+  "gold_article": "2014 London, Ontario, municipal election",
+  "gold_chunk_ids": [
+   [
+    29,
+    270859
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which specific collections listed in this bibliography feature both Barb Hendee and J.C. Hendee as authors?",
+  "reference_answer": "The collections that include both authors are The Keepers Captives, Claws, The Sleeping Curse, Silent Bells, The Forgotten Lord, The Forgotten Mistress, and Sagecraft Puppy Love.",
+  "gold_article": "Barb Hendee",
+  "gold_chunk_ids": [
+   [
+    7,
+    20071
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What intervention does Stacie King undertake to improve the romantic and professional life of Jamie Crimson?",
+  "reference_answer": "She decides to help him reunite with Rayne, which ultimately serves to save both his love life and his career.",
+  "gold_article": "All Out of Love (musical)",
+  "gold_chunk_ids": [
+   [
+    34,
+    321331
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What geographical features contribute the primary water supply to the stream located near Blackford?",
+  "reference_answer": "The main waters come from three sources: Maperton, Quarry Hill, and Sigwells Hill.",
+  "gold_article": "River Cam (Somerset)",
+  "gold_chunk_ids": [
+   [
+    19,
+    390636
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "According to System One of Problem Three, what numerical values are assigned to the masses located at points D, E, and F?",
+  "reference_answer": "The calculated masses for these three locations are 10, 9, and 13, respectively.",
+  "gold_article": "Mass point geometry",
+  "gold_chunk_ids": [
+   [
+    21,
+    182959
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which professional, who hails from Spain and Switzerland, was awarded the AIA Gold Medal in the year 2005?",
+  "reference_answer": "Santiago Calatrava received the award in 2005.",
+  "gold_article": "AIA Gold Medal",
+  "gold_chunk_ids": [
+   [
+    7,
+    144197
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Based on the provided text, what two specific philosophical viewpoints have critics used to characterize this dramatic work?",
+  "reference_answer": "Commentators have judged the play as being both anti-Puritan and anti-Stoic.",
+  "gold_article": "The Dutch Courtesan",
+  "gold_chunk_ids": [
+   [
+    12,
+    423460
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What was the final placement achieved by Chen's squad during the 2019 World Championships competition?",
+  "reference_answer": "The group placed fourth in the final event.",
+  "gold_article": "Chen Yile",
+  "gold_chunk_ids": [
+   [
+    34,
+    224382
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What structural difference exists between Mintaka and the other two stars in Orion's belt regarding their number of stellar components?",
+  "reference_answer": "Mintaka is a six-star system, while Alnilam is described as a singular star and Alnitak is composed of multiple components.",
+  "gold_article": "Orion's Belt",
+  "gold_chunk_ids": [
+   [
+    6,
+    66770
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "In which year did the individual lead the Missouri River Otters to a playoff appearance for the first time?",
+  "reference_answer": "The person guided the Otters to the playoffs in the 1999–2000 season.",
+  "gold_article": "Mark Reeds",
+  "gold_chunk_ids": [
+   [
+    15,
+    22515
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific materials are excluded from the lighter, transparent variant of this coating formulation?",
+  "reference_answer": "The pale clear version omits both asphaltum and cobalt.",
+  "gold_article": "Pontypool japan",
+  "gold_chunk_ids": [
+   [
+    14,
+    495357
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Regarding the 2025 U-20 Africa Cup of Nations, what grouping structure did the organizers implement when assigning the thirteen qualified teams?",
+  "reference_answer": "The participants were divided into one group consisting of five squads and two separate groups, each containing four teams.",
+  "gold_article": "2025 U-20 Africa Cup of Nations",
+  "gold_chunk_ids": [
+   [
+    41,
+    40302
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Identify the actress who portrayed the character Pramila in the movie *Attarintiki Daredi*.",
+  "reference_answer": "The actress who played Pramila in that film was Pranitha Subhash.",
+  "gold_article": "Filmfare Award for Best Supporting Actress – Telugu",
+  "gold_chunk_ids": [
+   [
+    13,
+    56567
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What type of naval force did Martín de Bertendona command during the preparations for the invasion of England?",
+  "reference_answer": "He commanded the Levant Squadron, which was composed of large Mediterranean merchant vessels carrying military equipment and troops.",
+  "gold_article": "Martín de Bertendona",
+  "gold_chunk_ids": [
+   [
+    24,
+    345359
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific techniques and materials were involved in the creation of the 44 Mile Film, and where did the filming take place?",
+  "reference_answer": "The film was constructed by scanning and re-photographing 35mm and 70mm film leader onto 16mm negative. It incorporated animation, phone videos, stills, and scrolling website videos, with the final print being dragged through a slot canyon in Utah.",
+  "gold_article": "Jennifer West",
+  "gold_chunk_ids": [
+   [
+    22,
+    378477
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What variables dictate the precise distance that the evanescent wave extends into the material being analyzed during an ATR measurement?",
+  "reference_answer": "The exact penetration depth is determined by the wavelength of the light, the angle at which it strikes the surface, and the refractive indices of both the crystal and the medium being examined.",
+  "gold_article": "Attenuated total reflectance",
+  "gold_chunk_ids": [
+   [
+    11,
+    382005
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Describe how Sanskrit knowledge traveled from India to China, specifically mentioning the actions of two different Chinese travelers.",
+  "reference_answer": "Indian texts were brought to China by Faxian, who translated them into Chinese by 418 CE. Later, Xuanzang learned Sanskrit in India and transported 657 Sanskrit writings to China during the seventh century.",
+  "gold_article": "Sanskrit",
+  "gold_chunk_ids": [
+   [
+    1,
+    224493
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What do the two components of the Ksi Gingolx name signify when translated into the Nisga'a language?",
+  "reference_answer": "The term 'Ksi' means a river or drainage basin, and 'Gingolx' refers to a place where scalps were displayed following a historical battle.",
+  "gold_article": "Ksi Gingolx",
+  "gold_chunk_ids": [
+   [
+    41,
+    394645
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific issue was Leslie involved in addressing during 2006 when she worked with Jay Maynard and Randy Constan?",
+  "reference_answer": "She was advocating for network neutrality.",
+  "gold_article": "Leslie Hall",
+  "gold_chunk_ids": [
+   [
+    12,
+    344236
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What type of legal action did this attorney handle in 1995 involving two California cemeteries and the mishandling of human remains?",
+  "reference_answer": "He represented families in statewide class-action suits concerning the improper handling of bodies, which resulted in empty caskets.",
+  "gold_article": "Jeffrey Steinberger",
+  "gold_chunk_ids": [
+   [
+    22,
+    111490
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific event appears to have prompted the Chinese State Administration to mandate the shutdown of Apple's iTunes Movie and iBooks stores?",
+  "reference_answer": "The digital stores were ordered to close because of the availability of the film Ten Years within the iTunes Movie store.",
+  "gold_article": "Ten Years (2015 film)",
+  "gold_chunk_ids": [
+   [
+    31,
+    132180
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What physical characteristics define the exterior structure of the shells found in this group?",
+  "reference_answer": "The shell is generally shaped like a torpedo and has rounded or indistinct shoulders. It also possesses two or more raised lines on the top of the whorls, along with distinct, rough projections on the main body section.",
+  "gold_article": "Conus (Leporiconus)",
+  "gold_chunk_ids": [
+   [
+    25,
+    258053
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What is the name of the individual who designed the original structure of Our Lady of Angels Church, and what style of architecture was employed in its construction?",
+  "reference_answer": "The architect was Louis Guerre, and the building was constructed using Greco Roman architecture.",
+  "gold_article": "Our Lady of Angels Church, Puducherry",
+  "gold_chunk_ids": [
+   [
+    31,
+    15394
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What title did the band give to their Serbian rendition of Willie Dixon’s song on the 1987 album?",
+  "reference_answer": "The Serbian cover of Willie Dixon's song was titled \"Crveni petao.\"",
+  "gold_article": "Tunel (band)",
+  "gold_chunk_ids": [
+   [
+    24,
+    128274
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "In the context of player movements, which defensive athlete became available after leaving his previous club on June 28, 2025?",
+  "reference_answer": "Hong Jeong-un became free after departing from Daegu FC.",
+  "gold_article": "2025–26 Muangthong United F.C. season",
+  "gold_chunk_ids": [
+   [
+    41,
+    419522
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What geographical locations were the subjects of Tobias Lennart Billström's historical essays while he was a student at Cambridge?",
+  "reference_answer": "His academic writing focused on British colonial history, specifically concerning officers who were stationed in India and Jamaica.",
+  "gold_article": "Tobias Billström",
+  "gold_chunk_ids": [
+   [
+    13,
+    84447
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What diverse subjects did Maryellen Noreika handle while she was working in private practice before becoming a judge?",
+  "reference_answer": "She specialized in patent law, representing parties involved in areas like chemistry, consumer products, biotechnology, and medical devices.",
+  "gold_article": "Maryellen Noreika",
+  "gold_chunk_ids": [
+   [
+    33,
+    323164
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What prevented Lily from leaving the apartment when Robin needed a razor?",
+  "reference_answer": "Lily was unable to depart because of a circumstance related to Ted's activities.",
+  "gold_article": "Third Wheel (How I Met Your Mother)",
+  "gold_chunk_ids": [
+   [
+    16,
+    299503
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What real-world military activities of the Asturian forces might explain the excessive optimism regarding Christian control over the peninsula, according to Kenneth Baxter Wolf?",
+  "reference_answer": "The Asturian armies were taking advantage of the weakness of the Umayyad emirate of Córdoba and conducting raids deep into Muslim territory.",
+  "gold_article": "Chronica Prophetica",
+  "gold_chunk_ids": [
+   [
+    19,
+    456338
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "How does the classification of species into a single clade provide greater predictive value compared to classifying them using a collection of different clades?",
+  "reference_answer": "Monophyletic grouping allows for numerous predictions about an organism's structure and reproductive characteristics because these traits are shared derived features. Conversely, polyphyletic groupings are less useful for forecasting due to the possibility of convergent evolution.",
+  "gold_article": "Polyphyly",
+  "gold_chunk_ids": [
+   [
+    3,
+    302061
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What different types of flora are found on the various sections of Mount Nyangani?",
+  "reference_answer": "The summit area is covered by heath, while the eastern slopes contain evergreen forest and the western side has grassland.",
+  "gold_article": "Mount Nyangani",
+  "gold_chunk_ids": [
+   [
+    14,
+    160197
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific leadership positions did Lothar Voigtländer hold within German musical organizations during the period from 1990 through 1996?",
+  "reference_answer": "Voigtländer was the chairman of the Berlin Composers' Association and served as a member of the Federal Executive Board of the German Composers' Association.",
+  "gold_article": "Lothar Voigtländer",
+  "gold_chunk_ids": [
+   [
+    36,
+    267569
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific therapeutic fields does Sumitomo Pharma America, Inc. concentrate on when providing scientific advancements?",
+  "reference_answer": "The subsidiary focuses on critical patient needs across several areas, including psychiatry, neurology, oncology, urology, and rare diseases.",
+  "gold_article": "Sumitomo Pharma",
+  "gold_chunk_ids": [
+   [
+    21,
+    197563
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What forms of recognition and political involvement did Sir John Oswald experience after leaving active military duty?",
+  "reference_answer": "He was invested in two knighthood orders due to his service. He also tried unsuccessfully to enter parliament, using his influence within the army to back the Conservatives.",
+  "gold_article": "John Oswald (British Army officer)",
+  "gold_chunk_ids": [
+   [
+    18,
+    145917
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which neighboring municipalities share a border with the municipality of Loreto?",
+  "reference_answer": "The municipality of Loreto shares boundaries with Mulegé and Comondú.",
+  "gold_article": "Baja California Sur",
+  "gold_chunk_ids": [
+   [
+    3,
+    7301
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific changes did Francis M. Shea implement at the University of Buffalo School of Law during his tenure as dean?",
+  "reference_answer": "He expanded the library, hired additional faculty members, and promoted a teaching style that relied on casebooks instead of traditional lectures.",
+  "gold_article": "Francis M. Shea",
+  "gold_chunk_ids": [
+   [
+    25,
+    189421
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What defensive necessity determined the circular configuration of Palmanova?",
+  "reference_answer": "The design was greatly influenced by the fact that the city needed to function as a fortification.",
+  "gold_article": "Palmanova",
+  "gold_chunk_ids": [
+   [
+    10,
+    390480
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What combination of personal issues and financial problems contributed to Coralluzzo's dismissal from the National Wrestling Alliance governing body in 1999?",
+  "reference_answer": "His removal was linked to his poor health, owing a $6,000 debt to overseas wrestlers, and making racist comments.",
+  "gold_article": "Dennis Coralluzzo",
+  "gold_chunk_ids": [
+   [
+    32,
+    345039
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What type of business, established by J. Frank Fine in 1976, initially possessed two Boeing 707 aircraft?",
+  "reference_answer": "The entity was a leasing company.",
+  "gold_article": "Fine Air",
+  "gold_chunk_ids": [
+   [
+    2,
+    346001
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific reason led to Kanye West being removed from the festival's main performance schedule?",
+  "reference_answer": "He was disqualified because of an impractical, last-minute request for a custom-built dome stage.",
+  "gold_article": "Coachella 2019",
+  "gold_chunk_ids": [
+   [
+    39,
+    320164
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What is the specific function of cage-like or tent-like devices when monitoring insect populations that transition from an aquatic larval stage to a terrestrial adult form?",
+  "reference_answer": "These structures are utilized to capture water-dwelling insects, such as mosquitoes or odonates, during their shift from nymphs or pupae into flying adults.",
+  "gold_article": "Insect trap",
+  "gold_chunk_ids": [
+   [
+    9,
+    48779
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What are the four divisions used to organize the senior competitions in Western Australian rugby league?",
+  "reference_answer": "The categories include Men's First Grade, Men's Reserve Grade (Val Murphy Trophy), Women's Tackle, and Women's League Tag (Flag Belt).",
+  "gold_article": "Rugby league in Western Australia",
+  "gold_chunk_ids": [
+   [
+    19,
+    325824
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific types of sounds and musical genres influenced Geologist's personal creative interests?",
+  "reference_answer": "He is inspired by horror movie scores and music that uses unconventional sounds and textures, focusing on how abstract noises can affect listeners.",
+  "gold_article": "Geologist (musician)",
+  "gold_chunk_ids": [
+   [
+    19,
+    406565
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "In 2017, Shelbrooke assumed a specific role within the Conservative Party that involved promoting the United Kingdom's interests internationally while supporting centre-right political groups worldwide. What was this title?",
+  "reference_answer": "He became Vice Chairman (International) of the Conservative Party.",
+  "gold_article": "Alec Shelbrooke",
+  "gold_chunk_ids": [
+   [
+    22,
+    323722
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "For the tornado reported near Rockford, Ohio, what specific damage did materials from one building inflict upon nearby storage structures?",
+  "reference_answer": "The debris caused large dents to two of the grain silos.",
+  "gold_article": "June 12–13, 2013 derecho series",
+  "gold_chunk_ids": [
+   [
+    27,
+    312369
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What finishing position did Mont Tremblant achieve in the 1953 Grand National, and how far behind the victor was he?",
+  "reference_answer": "Mont Tremblant finished second in the race, being twenty lengths behind the horse that won.",
+  "gold_article": "Mont Tremblant (horse)",
+  "gold_chunk_ids": [
+   [
+    31,
+    273136
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Following the deliberation by the judging panel, what is the purpose of the host's appearance in the main room?",
+  "reference_answer": "The host summarizes the judges' opinions, detailing both positive and negative aspects of the performing group.",
+  "gold_article": "Disband (TV series)",
+  "gold_chunk_ids": [
+   [
+    20,
+    292796
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific event led to Firdevs being removed from his leadership roles in 1924?",
+  "reference_answer": "His removal occurred following a heated discussion about the arrest of Sultan-Galiev, during which Firdevs defended him while other Bolsheviks supported the detention.",
+  "gold_article": "İsmail Firdevs",
+  "gold_chunk_ids": [
+   [
+    39,
+    251787
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What are the two contrasting scholarly perspectives regarding the meaning of Shakespeare's presence in the Star Trek franchise?",
+  "reference_answer": "One scholar suggests that the use of Shakespeare reflects a long, unexamined element of American culture, while another argues it symbolizes a nineteenth-century Anglo-American world dominance adapted for an 1980s audience.",
+  "gold_article": "Shakespeare and Star Trek",
+  "gold_chunk_ids": [
+   [
+    36,
+    95005
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What governmental body was given control of the castle premises on July 1, 1961?",
+  "reference_answer": "The Swedish Civil Defence Board received the castle on that date.",
+  "gold_article": "Rosersberg Palace",
+  "gold_chunk_ids": [
+   [
+    14,
+    9516
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific academic achievements did María Elvira Salazar obtain, and what institutions granted those degrees?",
+  "reference_answer": "She earned a Bachelor of Arts degree in communications from the University of Miami and later received a Master of Public Administration from the Harvard Kennedy School.",
+  "gold_article": "María Elvira Salazar",
+  "gold_chunk_ids": [
+   [
+    32,
+    445719
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Based on the critical assessment from Twitch Film, what specific cinematic techniques contributed to the film's sense of realism?",
+  "reference_answer": "The movie used long handheld takes and an improvised feeling of constant movement, and it incorporated non-professional actors in background roles.",
+  "gold_article": "Hazard (2005 film)",
+  "gold_chunk_ids": [
+   [
+    20,
+    45898
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific cellular outcome is achieved by the CRL4ADCAF1-Vpr complex during HIV-1 infection, according to the provided text?",
+  "reference_answer": "This complex causes the degradation of the nuclear form of uracil-DNA glycosylase.",
+  "gold_article": "CUL4A",
+  "gold_chunk_ids": [
+   [
+    16,
+    393975
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "In the contest against Mississippi State, which players, besides Johnny Cain, each scored a single touchdown?",
+  "reference_answer": "Dixie Howell, McDaniel, Hillman Holley, Howard Chappell, Erskine Walker, Larry Hughes, and Bob Turner all scored one touchdown.",
+  "gold_article": "1932 Alabama Crimson Tide football team",
+  "gold_chunk_ids": [
+   [
+    21,
+    434667
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What was the number of local chapters that Chilekommittén achieved within one month following the 1973 military action?",
+  "reference_answer": "The organization reached seventy local groups in that timeframe.",
+  "gold_article": "Chilekommittén",
+  "gold_chunk_ids": [
+   [
+    27,
+    498311
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What was the professional relationship between Griselda Siciliani's character and her employer in the satirical police sitcom Sin Código?",
+  "reference_answer": "Her character, Flor, was a nerd who fell in love with her boss, but he did not seem to notice her feelings.",
+  "gold_article": "Griselda Siciliani",
+  "gold_chunk_ids": [
+   [
+    24,
+    219041
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What core principles did Ajayi cite as necessary for successfully engaging with communities that experience socioeconomic disadvantages?",
+  "reference_answer": "Ajayi stated that building trust is critical because it is often low among marginalized groups, and she also noted that patient interactions offer vital information for creating effective procedures.",
+  "gold_article": "Toyin Ajayi",
+  "gold_chunk_ids": [
+   [
+    40,
+    34963
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What genre of fiction did Anna Louisa Geertruida Bosboom-Toussaint adopt after 1870, moving away from historical romances?",
+  "reference_answer": "She began writing modern society novels, exemplified by her work *Delftsche Wonderdokter*.",
+  "gold_article": "Anna Louisa Geertruida Bosboom-Toussaint",
+  "gold_chunk_ids": [
+   [
+    5,
+    496166
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which institution secured the title during the 2007–08 NCAA Championship after playing against Notre Dame?",
+  "reference_answer": "Boston College won the championship by defeating Notre Dame with a score of 4–1.",
+  "gold_article": "Jeff Jackson (ice hockey, born 1955)",
+  "gold_chunk_ids": [
+   [
+    17,
+    397155
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What raw materials were mined at the Cornish Hush Mine during its operational history?",
+  "reference_answer": "The mine extracted lead ore and fluorspar.",
+  "gold_article": "Cornish Hush Mine",
+  "gold_chunk_ids": [
+   [
+    35,
+    72207
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which specific group of researchers produced a document that inventoried public land within Ahmedabad, Gujarat, India?",
+  "reference_answer": "The researchers who created this inventory were Ballaney, S., Marie-Agnes Bertaud, Patricia Clarke Annez, CK Koshy, Bindu Nair, Bimal Patel, Vidyadhar Phatak, and Vasudha Thawakar.",
+  "gold_article": "Bimal Patel (architect)",
+  "gold_chunk_ids": [
+   [
+    30,
+    120823
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific incident involving pardons caused Sir Peter Parker to compel Bligh to relinquish his post and travel back to Britain during the summer of 1799?",
+  "reference_answer": "Bligh granted clemency to two crew members, who were the captain's elderly servant and his twelve-year-old son, after a significant mutiny occurred.",
+  "gold_article": "Richard Rodney Bligh",
+  "gold_chunk_ids": [
+   [
+    19,
+    411590
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific advisory role did Chandra Manning hold at Harvard University during the years 2015 through 2017?",
+  "reference_answer": "She served as Special Advisor to the Dean of the Radcliffe Institute for Advance Study.",
+  "gold_article": "Chandra Manning",
+  "gold_chunk_ids": [
+   [
+    29,
+    206408
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Based on the provided statistics, what number of men corresponds to one hundred women who are eighteen years of age or older in this community?",
+  "reference_answer": "The data indicates that there were 82.9 males for every 100 females aged 18 and above.",
+  "gold_article": "Newton Grove, North Carolina",
+  "gold_chunk_ids": [
+   [
+    2,
+    227394
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific musical piece, performed by Rage Against the Machine, was played continuously for thirty hours during the radio station's format transition?",
+  "reference_answer": "The song was \"Killing in the Name,\" which was featured in a continuous loop stunt.",
+  "gold_article": "CKKS-FM",
+  "gold_chunk_ids": [
+   [
+    12,
+    455930
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "How do astronomers utilize R associations to understand galactic structures?",
+  "reference_answer": "These stellar groupings are used to map the arrangement of spiral arms within the galaxy because they are more abundant than OB associations.",
+  "gold_article": "Stellar association",
+  "gold_chunk_ids": [
+   [
+    3,
+    109248
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific historical death, linked to police detention and abuse, did Grande-Marlaska refuse to provide evidence about during a legislative session in March 2021?",
+  "reference_answer": "The files concerned the demise of Mikel Zabalza, which was alleged to be a result of torture while he was under the care of the Civil Guard in 1985.",
+  "gold_article": "Fernando Grande-Marlaska",
+  "gold_chunk_ids": [
+   [
+    34,
+    114438
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific area, which was formerly called Đông Ngàn, did Tuân visit when seeking supplementary records related to Nguyễn Du?",
+  "reference_answer": "He went to Kim Thiều, a town that is located in the same region as Yên Mẫn.",
+  "gold_article": "Nguyễn Quảng Tuân",
+  "gold_chunk_ids": [
+   [
+    23,
+    245670
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific kinds of scientific information are missing from earlier archaeological studies concerning Stone Age locations in the South Caucasus region?",
+  "reference_answer": "The existing records lack radiocarbon dating, proper stratigraphic links, and paleoecological data.",
+  "gold_article": "Osmantəpə",
   "gold_chunk_ids": [
    [
     38,
-    333575
+    45544
    ]
-  ],
-  "history": []
+  ]
+ },
+ {
+  "type": "single",
+  "question": "How did the presentation of sculptures by Auguste Rodin affect the professional opinion of Mauder, who was a prominent artist?",
+  "reference_answer": "Mauder remained unimpressed by the new styles that were exhibited in Prague.",
+  "gold_article": "Josef Mauder",
+  "gold_chunk_ids": [
+   [
+    37,
+    411345
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What conclusion have the majority of current academics reached regarding the nature of the deaconess consecration ritual?",
+  "reference_answer": "Most modern scholars are convinced that the rite was fully a sacrament when evaluated using contemporary terminology.",
+  "gold_article": "Deaconess",
+  "gold_chunk_ids": [
+   [
+    5,
+    222061
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What distinct issues concerning land management or rural population dynamics are addressed by the academic papers cited regarding Albania?",
+  "reference_answer": "The listed studies examine topics such as land fragmentation, the effects of international migration on family farms, and changes in land cover following post-socialist economic reforms.",
+  "gold_article": "Agriculture in Albania",
+  "gold_chunk_ids": [
+   [
+    20,
+    265763
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What was the main objective behind the pediatric robotic exoskeletons that Garcia started designing?",
+  "reference_answer": "The goal of these devices was to offer gait support to aid in the recovery of children who were injured or suffering from neuromuscular diseases.",
+  "gold_article": "Elena García Armada",
+  "gold_chunk_ids": [
+   [
+    37,
+    243866
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "How did Pyotr Alexandrovich Chikhachyov manage to pursue his interest in scientific expeditions and research, given that he was not a professional scientist?",
+  "reference_answer": "He possessed adequate financial resources and sufficient scientific background, which allowed him to commit himself fully to the field of study.",
+  "gold_article": "Pyotr Chikhachyov",
+  "gold_chunk_ids": [
+   [
+    6,
+    443937
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What mechanical issue caused Benedicto Caldarella to cease competition during the 1964 United States Grand Prix?",
+  "reference_answer": "The gearbox of his motorcycle broke while he was racing.",
+  "gold_article": "Benedicto Caldarella",
+  "gold_chunk_ids": [
+   [
+    17,
+    297354
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific actions does the Tätowierkunst e.V. take beyond holding art displays to advance the status of tattooing?",
+  "reference_answer": "The organization promotes academic study related to tattooing, encourages its recognition as cultural heritage, and has supported artists in securing eligibility for a specific German social security fund.",
+  "gold_article": "Tätowierkunst",
+  "gold_chunk_ids": [
+   [
+    39,
+    200476
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Who assumed command of the allied military groups after the Voulet–Chanoine Mission killed a French officer?",
+  "reference_answer": "Lamy took charge of the united forces.",
+  "gold_article": "Battle of Kousséri",
+  "gold_chunk_ids": [
+   [
+    10,
+    230697
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Regarding its commercial infrastructure, where are the majority of retail establishments located in relation to the central district of this town?",
+  "reference_answer": "Most shopping areas are situated on the outskirts of the community, specifically toward Koblenz. The town center itself features a large pedestrian area.",
+  "gold_article": "Mayen",
+  "gold_chunk_ids": [
+   [
+    6,
+    332787
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific professional activities did Alex undertake in Crimea that eventually led to his employment with a Ukrainian television channel?",
+  "reference_answer": "He directed a music video for former members of his band, which subsequently resulted in him being hired as both a video editor and director at STB.",
+  "gold_article": "Oleksandr Kuziakin",
+  "gold_chunk_ids": [
+   [
+    42,
+    21821
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What primary concern influenced Frederick Keppel's backing of the commission's work?",
+  "reference_answer": "He was motivated by his worry regarding the preservation of existing racial boundaries.",
+  "gold_article": "Carnegie Commission of Investigation on the Poor White Question in South Africa",
+  "gold_chunk_ids": [
+   [
+    17,
+    71587
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "How did the entity known as Azzam Publications contribute to criminal activities?",
+  "reference_answer": "They operated a series of websites from the United States that were designed to incite readers to violence and supply resources to groups such as the Taliban and Al Qaeda.",
+  "gold_article": "Syed Talha Ahsan",
+  "gold_chunk_ids": [
+   [
+    25,
+    478280
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What non-athletic forms of gambling and related activities are overseen by the Games and Amusements Board?",
+  "reference_answer": "The organization has jurisdiction over wagering, equine competitions, and various types of combat sports.",
+  "gold_article": "Games and Amusements Board",
+  "gold_chunk_ids": [
+   [
+    33,
+    58710
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What action allowed Torp to successfully bring the conspiracy involving Dreyer into public view?",
+  "reference_answer": "He collaborated with a journalist who held left-wing views, Henrik Moll, resulting in the revelation being broadcast nationally.",
+  "gold_article": "King's Game",
+  "gold_chunk_ids": [
+   [
+    12,
+    417003
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "The eldest daughter, Chacha, achieved what position within Hideyoshi's household, and who was her child?",
+  "reference_answer": "She became a concubine to Hideyoshi, and she was the mother of his heir apparent, Hideyori.",
+  "gold_article": "Oichi",
+  "gold_chunk_ids": [
+   [
+    7,
+    156255
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific electrical setup causes some rail transport to be excluded from the category of converter systems?",
+  "reference_answer": "These railways utilize a direct current source which is subsequently changed into three phases aboard the engine or motive power unit.",
+  "gold_article": "Three-phase AC railway electrification",
+  "gold_chunk_ids": [
+   [
+    22,
+    333930
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What two specific roles did Philip Maloney occupy with the Vancouver Canucks between 1974 and 1976?",
+  "reference_answer": "He served as both a coach and the general manager of the team during that period.",
+  "gold_article": "Phil Maloney",
+  "gold_chunk_ids": [
+   [
+    15,
+    168532
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What individual is ultimately exposed as the real Dr. Zodiac?",
+  "reference_answer": "Fred Rhadini is the person who was actually Dr. Zodiac.",
+  "gold_article": "Charlie Chan at Treasure Island",
+  "gold_chunk_ids": [
+   [
+    23,
+    384924
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What artistic styles did Federico Peralta Ramos represent during his career as an artist?",
+  "reference_answer": "He was associated with dadaism and the avant-garde movements of the sixties.",
+  "gold_article": "Colegio Cardenal Newman",
+  "gold_chunk_ids": [
+   [
+    26,
+    24348
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific milestones relate to the formal study of architecture in Uruguay, including the date a major university began offering the discipline and who contributed to its later improvement?",
+  "reference_answer": "The University of the Republic included architecture among its degree programs in 1888. The curriculum received an extra boost some decades afterward thanks to the French professor Joseph Carré.",
+  "gold_article": "Architecture of Uruguay",
+  "gold_chunk_ids": [
+   [
+    42,
+    46556
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific agreement caused a spike in immigration between 1983 and 1984?",
+  "reference_answer": "The second immigration peak was likely a result of the Orderly Departure Program, which was an agreement made in 1982 allowing relatives to leave Vietnam and move to Australia.",
+  "gold_article": "Vietnamese Australians",
+  "gold_chunk_ids": [
+   [
+    9,
+    199873
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Describe the selection process for the 'Best Chinese Song of the Year' award.",
+  "reference_answer": "In the final round, two songs are publicly rated by a panel of 101 media juries. The song that secures the highest number of votes is given the title.",
+  "gold_article": "Sing My Song season 2",
+  "gold_chunk_ids": [
+   [
+    31,
+    225824
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What factors contributed to the limited political presence of Democrats within the Oregon legislature during the years 1900 through 1954?",
+  "reference_answer": "Democratic representation in the state government never surpassed fifteen percent during that span, leading Republican primaries to become the primary form of competition.",
+  "gold_article": "1920 United States presidential election in Oregon",
+  "gold_chunk_ids": [
+   [
+    35,
+    480129
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What modern musical components did Caroline Rose include in her third album that contrasted with the acoustic nature of her previous releases?",
+  "reference_answer": "The record incorporated bass synthesizers and drum programming, marking a shift from her earlier Americana style.",
+  "gold_article": "Loner (Caroline Rose album)",
+  "gold_chunk_ids": [
+   [
+    36,
+    494212
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific types of fish do white-beaked dolphins primarily consume as part of their diet?",
+  "reference_answer": "They feed predominantly on gadoid fishes, including cod, haddock, and whiting.",
+  "gold_article": "White-beaked dolphin",
+  "gold_chunk_ids": [
+   [
+    3,
+    302533
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "How does the Roberval balance ensure that the measured mass remains consistent, even if the objects are positioned differently on the weighing plates?",
+  "reference_answer": "The scale determines the object's weight by balancing it against standardized masses until the system reaches a level state. This method ensures the measured mass is equal to the calibrated weights regardless of placement.",
+  "gold_article": "Roberval balance",
+  "gold_chunk_ids": [
+   [
+    9,
+    157500
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What common children's verse was modified to contain the phrase \"Jack go under Limbo stick\"?",
+  "reference_answer": "The nursery rhyme 'Jack be nimble, Jack be quick, Jack jumped over the candlestick' was changed.",
+  "gold_article": "Limbo Rock",
+  "gold_chunk_ids": [
+   [
+    21,
+    115384
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specialized facilities and recreational areas are available at Braeside School, besides standard classrooms?",
+  "reference_answer": "The campus includes two libraries, a music room, three science laboratories, playing fields, and an assembly hall capable of seating 300 people.",
+  "gold_article": "Braeside School (Nairobi)",
+  "gold_chunk_ids": [
+   [
+    16,
+    279373
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What is the name of the studio album that was issued on December 15, 2017?",
+  "reference_answer": "The title of the album is Black Magic.",
+  "gold_article": "Yemi Alade discography",
+  "gold_chunk_ids": [
+   [
+    37,
+    360270
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What industrial accident resulted in John Cary Morgan being classified as 4-F by the Selective Service System?",
+  "reference_answer": "He suffered a broken neck while employed at an oil-drilling site for Texaco.",
+  "gold_article": "John C. Morgan",
+  "gold_chunk_ids": [
+   [
+    9,
+    105461
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Regarding his professional counterpart, Bobby Peel, what positive traits were noted about Briggs' character, and what specific event led to Briggs' passing in 1902?",
+  "reference_answer": "Briggs was described as hardworking and cheerful. He died on January 11, 1902, at Cheadle Royal Hospital.",
+  "gold_article": "Johnny Briggs (cricketer)",
+  "gold_chunk_ids": [
+   [
+    7,
+    162465
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What two bodily perceptions are investigated by Peyrafitte in her KARSTIC-Action Paintings?",
+  "reference_answer": "The paintings examine proprioception, which is the sense of body position, and kinesthesia, which is the sense of body movement.",
+  "gold_article": "Nicole Peyrafitte",
+  "gold_chunk_ids": [
+   [
+    22,
+    229500
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which specific team within the Toowoomba Rugby League has accumulated the greatest quantity of A-Grade championship victories?",
+  "reference_answer": "The Toowoomba Valleys Roosters have won ten A-Grade premierships.",
+  "gold_article": "Toowoomba Rugby League",
+  "gold_chunk_ids": [
+   [
+    35,
+    90359
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific features did FontHaus include when they released the 2010 revival known as Bank Gothic Pro?",
+  "reference_answer": "The updated version included a lowercase character set, small caps, and an expanded collection of punctuation symbols.",
+  "gold_article": "Bank Gothic",
+  "gold_chunk_ids": [
+   [
+    13,
+    285389
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which Norwegian corporation became involved in developing multipurpose icebreakers for offshore oil field operations during the early 1990s?",
+  "reference_answer": "The company was Ugland Offshore AS, which later changed its name to DSND Offshore AS.",
+  "gold_article": "MSV Botnica",
+  "gold_chunk_ids": [
+   [
+    24,
+    189260
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What contrasting opinions did different critics offer regarding the sound design of the game?",
+  "reference_answer": "Some reviewers highly praised the music, calling it memorable and expertly performed for an action title. Conversely, other commentators felt that the audio was only acceptable.",
+  "gold_article": "Bucky O'Hare (NES video game)",
+  "gold_chunk_ids": [
+   [
+    21,
+    215682
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What type of building is the Temple of Clitumnus, and what construction material was primarily utilized in its creation?",
+  "reference_answer": "The Temple of Clitumnus is an early medieval church. It was constructed mainly using spolia, which are materials salvaged from ancient Roman structures nearby.",
+  "gold_article": "Temple of Clitumnus",
+  "gold_chunk_ids": [
+   [
+    20,
+    15542
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What central ideas, such as familial bonds or masculine roles, did the filmmaker intend to examine in The Place Beyond the Pines?",
+  "reference_answer": "The director envisioned the main themes to revolve around fathers and sons, masculine identity, and the concept of legacy.",
+  "gold_article": "The Place Beyond the Pines",
+  "gold_chunk_ids": [
+   [
+    25,
+    90820
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What decorative elements, made of light-colored masonry, are used on the exterior surface of the Holy Trinity Parish Hall?",
+  "reference_answer": "The red brick walls are accented by horizontal bands of cream bricks, and this same pale material is also used for the window sills and above the openings.",
+  "gold_article": "Holy Trinity Parish Hall, Fortitude Valley",
+  "gold_chunk_ids": [
+   [
+    28,
+    243017
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific geographical features influenced the design and use of flat-bottomed vessels in Asian shipbuilding?",
+  "reference_answer": "These craft were adapted for navigating the shallow waters that are common in the rivers found throughout China.",
+  "gold_article": "Shipbuilding in the early modern period",
+  "gold_chunk_ids": [
+   [
+    34,
+    187751
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What political status did the territory of Aragon assume after Galindo Aznárez II passed away?",
+  "reference_answer": "The county of Aragon was absorbed into the crown of Navarre, leading the Navarrese rulers to appoint non-sovereign counts for the region.",
+  "gold_article": "County of Aragon",
+  "gold_chunk_ids": [
+   [
+    14,
+    10766
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What company acquired the HungryGoWhere website and brought it back into service in June of 2022?",
+  "reference_answer": "The technology company Grab took over the website on June 15, 2022.",
+  "gold_article": "HungryGoWhere",
+  "gold_chunk_ids": [
+   [
+    28,
+    239446
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific flaw did some reviewers observe regarding the quality of the German DVD release?",
+  "reference_answer": "One reviewer complained that the RBB logo was still visible in the corner of the picture, which indicated that the media had been taken from a television broadcast.",
+  "gold_article": "Bernard and the Genie",
+  "gold_chunk_ids": [
+   [
+    9,
+    222534
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific event led to the finding of a metallic crucifix within a house wall in Old Goa?",
+  "reference_answer": "Afonso de Albuquerque discovered the crucifix a few days after the conquest of Tiswadi in November 1510.",
+  "gold_article": "Pre-Portuguese Christianity in Goa",
+  "gold_chunk_ids": [
+   [
+    25,
+    250381
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "How do the service requirements for Strathcona County's public aviation needs differ between Josephburg Airport and Cooking Lake Airport?",
+  "reference_answer": "The Warren Thomas Aerodrome, known as Josephburg Airport, serves the remaining thirteen percent of the county's needs. Cooking Lake Airport accommodates eighty-seven percent of those needs.",
+  "gold_article": "Strathcona County",
+  "gold_chunk_ids": [
+   [
+    6,
+    419588
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which two organizations collaborated to start the Plinian Core project in 2005?",
+  "reference_answer": "The development began as a collaborative effort between Instituto Nacional de Biodiversidad and GBIF Spain.",
+  "gold_article": "Plinian Core",
+  "gold_chunk_ids": [
+   [
+    31,
+    139020
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific activity near İztuzu Beach prompted the creation of the Köyceğiz-Dalyan Special Environmental Protection Area?",
+  "reference_answer": "The plan by developers to construct a luxury hotel on the nearby beach, which is a breeding ground for endangered sea turtles, caused international concern.",
+  "gold_article": "Dalyan",
+  "gold_chunk_ids": [
+   [
+    11,
+    484755
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "During the period spanning 1980 to 1997, what dual roles did the ballet artist hold at the Paris Opera?",
+  "reference_answer": "She taught and trained dancers while also producing Harald Lander's Etudes for several prominent international companies.",
+  "gold_article": "Josette Amiel",
+  "gold_chunk_ids": [
+   [
+    39,
+    330371
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific international programs does DonNTU participate in, including those related to Germany or Poland?",
+  "reference_answer": "DonNTU is listed as a participant in DAAD Eastern Partnerships and BWTZ-Programm. It also benefits from grants provided by the Ministry of Education and Science in Poland.",
+  "gold_article": "Donetsk National Technical University",
+  "gold_chunk_ids": [
+   [
+    15,
+    257447
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What health issue prompted the scientist to leave his post in India?",
+  "reference_answer": "He departed from India in 1913 because of reasons related to his physical well-being.",
+  "gold_article": "Augustus Daniel Imms",
+  "gold_chunk_ids": [
+   [
+    12,
+    20270
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific types of military projects did Proxmire help prevent while working on the Senate Armed Services Committee?",
+  "reference_answer": "He was instrumental in blocking 'pork barrel' projects and exposed wasteful military expenditures.",
+  "gold_article": "William Proxmire",
+  "gold_chunk_ids": [
+   [
+    4,
+    257601
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What characteristic defines the roofline of the traditional dwellings constructed by the Minangkabau people?",
+  "reference_answer": "These homes are notable for having multiple gables, and their ridge ends sweep dramatically upward.",
+  "gold_article": "Rumah adat",
+  "gold_chunk_ids": [
+   [
+    23,
+    451750
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "In a high-low split game, what specific circumstance allows the player who holds a guaranteed low hand to potentially win the entire pot?",
+  "reference_answer": "The player with the low hand might receive a lucky final card that enables them to achieve a higher hand, such as a straight or a flush.",
+  "gold_article": "Freeroll",
+  "gold_chunk_ids": [
+   [
+    1,
+    186009
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific titles did the younger male squad secure during the 2018 season?",
+  "reference_answer": "The team won the Donegal Northen Regional Board Division 2 League Minor Final, the Donegal All-County League Minor Final, and the Donegal Division 2 Minor Championship Final.",
+  "gold_article": "CLG Gaeil Fhánada",
+  "gold_chunk_ids": [
+   [
+    37,
+    335224
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Why did the collective of painters who gathered at Marshall Glasier's residence reject the prevailing American art movement?",
+  "reference_answer": "The group of artists disapproved of the style known as American Regionalist painting.",
+  "gold_article": "John Wilde (artist)",
+  "gold_chunk_ids": [
+   [
+    12,
+    195511
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "According to the provided text, where did Webber establish a working location in Harrogate, and which specific painter was his professional companion there?",
+  "reference_answer": "Webber worked in a studio in Harrogate starting in 1888, and he shared this space with the painter Thomas Holroyd.",
+  "gold_article": "William John Seward Webber",
+  "gold_chunk_ids": [
+   [
+    38,
+    120344
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "In a cash value life insurance contract that has been classified as a Modified Endowment Contract, what is the order in which funds are utilized when making distributions?",
+  "reference_answer": "The policy first uses money from taxable gains before it draws from contributions that were not subject to taxes.",
+  "gold_article": "Modified endowment contract",
+  "gold_chunk_ids": [
+   [
+    31,
+    371469
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "During the 1996 government, which leader, who was part of the Communist Refoundation Party, held the second-highest executive position?",
+  "reference_answer": "Walter Veltroni served as Deputy Prime Minister.",
+  "gold_article": "The Olive Tree (Italy)",
+  "gold_chunk_ids": [
+   [
+    5,
+    104136
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "In the context of muscle fatigue theories, what is the fundamental difference between the central mechanism and the peripheral model regarding where failure originates?",
+  "reference_answer": "The peripheral model assumes that failure begins at one or more sites within the contraction chain, whereas the central model is an integrated process that initiates fatigue through reduced muscle activation before cellular breakdown happens.",
+  "gold_article": "Weakness",
+  "gold_chunk_ids": [
+   [
+    4,
+    79297
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "How did the wide distribution of graphic images influence the exchange of ideas among artists in Europe?",
+  "reference_answer": "The circulation of these reproductions allowed artistic influences to be transmitted far beyond the boundaries of a single city.",
+  "gold_article": "Old master print",
+  "gold_chunk_ids": [
+   [
+    13,
+    168219
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Beyond establishing a particular religious organization, what specific roles did Cyrus Pitt Grosvenor hold within the movement against human bondage?",
+  "reference_answer": "He served as an agent for the American Anti-Slavery Society and was a prominent leader in Massachusetts and Connecticut.",
+  "gold_article": "Cyrus Pitt Grosvenor",
+  "gold_chunk_ids": [
+   [
+    23,
+    312189
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What methods did Helena Gros Conley utilize to defend the Huron Cemetery from being developed or sold by federal authorities?",
+  "reference_answer": "She and her sisters occupied the grounds in a makeshift fort, physically guarded the area, and reportedly used curses against political adversaries.",
+  "gold_article": "Helena Conley",
+  "gold_chunk_ids": [
+   [
+    42,
+    230279
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "According to Keith Lewis, what specific issue led him to remove Carrie Prejean from her duties as Miss California USA?",
+  "reference_answer": "Lewis stated that it was clear Carrie was unwilling to fulfill her contractual obligations and work together.",
+  "gold_article": "Miss Teen USA 2003",
+  "gold_chunk_ids": [
+   [
+    15,
+    34777
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "In what ways are Hebridean sheep utilized in conservation efforts to preserve grasslands or heathlands?",
+  "reference_answer": "These animals are hardy and can thrive on rough grazing. They are especially good at controlling brush because they have a strong preference for browsing.",
+  "gold_article": "Hebridean sheep",
+  "gold_chunk_ids": [
+   [
+    11,
+    127277
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What was the official perspective of the People's Republic of China regarding East Bengal and Indian expansionism during the conflict?",
+  "reference_answer": "The PRC maintained that East Bengal was a part of Pakistan, and they viewed Indian expansion as the primary threat to the region.",
+  "gold_article": "Proletarian Party of East Bengal",
+  "gold_chunk_ids": [
+   [
+    11,
+    195357
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific subjects did Joseph Tyrrell Baylee debate with Matthew Bridges and Edward Miall?",
+  "reference_answer": "He debated Matthew Bridges concerning Protestantism versus Catholicism, and he discussed Church establishments with Edward Miall.",
+  "gold_article": "Joseph Baylee",
+  "gold_chunk_ids": [
+   [
+    24,
+    403551
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What sequence of professional endeavors did Mandar undertake between leaving Dempo and joining Mumbai City in 2020?",
+  "reference_answer": "He secured a permanent agreement with Goa, followed by a brief training period and trial with the Spanish club Villarreal CF.",
+  "gold_article": "Mandar Rao Dessai",
+  "gold_chunk_ids": [
+   [
+    28,
+    16932
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What domestic activities does the athlete engage in at her residence, besides her professional endorsements?",
+  "reference_answer": "She maintains a garden where she grows vegetables and herbs, and she also keeps backyard chickens.",
+  "gold_article": "Natalie Coughlin",
+  "gold_chunk_ids": [
+   [
+    5,
+    331140
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What two significant events impacted the number of visitors to the Dales during 2020 and 2021?",
+  "reference_answer": "The region saw a decline in tourism because of restrictions related to the COVID-19 pandemic, but an increase was anticipated due to a television series filmed within the area.",
+  "gold_article": "Yorkshire Dales",
+  "gold_chunk_ids": [
+   [
+    3,
+    108954
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which well-known worship musicians benefited from the professional guidance of this figure during their time at Integrity Music?",
+  "reference_answer": "He helped develop the careers of prominent artists including Paul Baloche, Ron Kenoly, and Darlene Zschech.",
+  "gold_article": "Don Moen",
+  "gold_chunk_ids": [
+   [
+    9,
+    395654
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What was the approximate number of armed indigenous fighters who joined the European contingent at the encampment near Ngwapa hill?",
+  "reference_answer": "Approximately 750 armed African auxiliaries were present.",
+  "gold_article": "Tuli Block",
+  "gold_chunk_ids": [
+   [
+    20,
+    475048
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What natural event caused the Conwy Valley line to temporarily cease rail service and switch to bus transportation?",
+  "reference_answer": "Storm Gareth, which happened on March 16, 2019, resulted in major flood damage to the track and formation at several locations.",
+  "gold_article": "North Llanrwst railway station",
+  "gold_chunk_ids": [
+   [
+    9,
+    368010
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which opponent did Evgeny Donskoy force into a three-set battle during the Indian Wells Masters 1000 tournament?",
+  "reference_answer": "He challenged Andy Murray to the extended match.",
+  "gold_article": "Evgeny Donskoy",
+  "gold_chunk_ids": [
+   [
+    23,
+    7221
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What factor caused Texas to reject the Democratic candidate during the 1928 presidential contest?",
+  "reference_answer": "Prejudice against Catholics influenced the state's decision, leading Texas to vote against the Democratic nominee Al Smith.",
+  "gold_article": "Texas Democratic Party",
+  "gold_chunk_ids": [
+   [
+    14,
+    184696
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What types of visual records, besides site plans and archaeological drawings, did Denis Grant King produce while working at Avebury?",
+  "reference_answer": "He created observational cartoons for the amusement of his colleagues.",
+  "gold_article": "Denis Grant King",
+  "gold_chunk_ids": [
+   [
+    32,
+    180491
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What arrangement allowed the principalities of Guria and Mingrelia to prevent their complete absorption by the Ottoman Empire?",
+  "reference_answer": "These regions remained loosely affiliated with the main government located in Kutaisi through the Catholicate of Abkhazia.",
+  "gold_article": "Georgian civil war of 1623–1658",
+  "gold_chunk_ids": [
+   [
+    42,
+    124979
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific awards and titles has the musical artist received from Sri Venkateshwara Social and Cultural Organization?",
+  "reference_answer": "The organization bestowed upon her the title 'Sangeetha Saraswati' and the Best Teacher Award.",
+  "gold_article": "Pattu Rajagopalan",
+  "gold_chunk_ids": [
+   [
+    24,
+    262102
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which pair of scholars investigated the differences between seals originating in Minoan culture and those from Mesopotamia, utilizing comparative production methods?",
+  "reference_answer": "L. Gorelick and A. J. Gwinnett published a study on this topic in 1992.",
+  "gold_article": "Ancient Near Eastern seals and sealing practices",
+  "gold_chunk_ids": [
+   [
+    29,
+    82196
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "In what year was the significant early medieval collection of metal objects located under the church floor?",
+  "reference_answer": "The treasure was discovered in 1958.",
+  "gold_article": "St Ninian's Isle",
+  "gold_chunk_ids": [
+   [
+    7,
+    356884
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "The character Agatha Harkness was revealed to belong to a hidden gathering of witches because of the actions of which offspring?",
+  "reference_answer": "Her son, Nicholas Scratch, took control of the town and convinced its inhabitants that she had betrayed the community's secrets.",
+  "gold_article": "Agatha Harkness",
+  "gold_chunk_ids": [
+   [
+    9,
+    298374
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What are the maximum elevation and depression angles that the C/1914 gun platforms could achieve?",
+  "reference_answer": "The mountings are capable of elevating up to 20 degrees and depressing down to minus five degrees.",
+  "gold_article": "Mackensen-class battlecruiser",
+  "gold_chunk_ids": [
+   [
+    5,
+    298451
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What was the final score and the opposing team when Briton Nikora scored two tries during the 2020 NRL season?",
+  "reference_answer": "The game ended with a score of 38-28, and Cronulla lost to Canberra.",
+  "gold_article": "Briton Nikora",
+  "gold_chunk_ids": [
+   [
+    35,
+    43725
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific religious characteristics caused Stephen Bachiler to be removed from his position as a clergyman in Hampshire?",
+  "reference_answer": "He was dismissed from his post because of his Puritanical views while King James I was reigning.",
+  "gold_article": "Stephen Bachiler",
+  "gold_chunk_ids": [
+   [
+    1,
+    236702
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific framing and textual requirements govern the display of the Emblem when it is used on an official seal?",
+  "reference_answer": "The emblem must be enclosed within either a round or oval border, and the name of the corresponding ministry or department must be written inside that frame.",
+  "gold_article": "State Emblem of India (Prohibition of Improper Use) Act, 2005",
+  "gold_chunk_ids": [
+   [
+    27,
+    224276
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "How does the potential viewing area of a lunar eclipse contrast with the viewing area of a solar eclipse?",
+  "reference_answer": "A lunar event may be seen from anywhere on the night side of Earth, while a solar event can only be observed from a relatively limited region of the world.",
+  "gold_article": "November 1938 lunar eclipse",
+  "gold_chunk_ids": [
+   [
+    33,
+    212670
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What assessment did the Setanta Sports pundits offer regarding the physical altercation involving James McCarthy?",
+  "reference_answer": "The commentators dismissed the incident, stating that it was merely a push.",
+  "gold_article": "Eye-gouging (Gaelic football)",
+  "gold_chunk_ids": [
+   [
+    38,
+    443462
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Regarding his personal life, what position did Waldman's wife hold at the Fleischer Studio when he first encountered her?",
+  "reference_answer": "She was employed as an animation checker.",
+  "gold_article": "Myron Waldman",
+  "gold_chunk_ids": [
+   [
+    4,
+    264885
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific evidence caused the dismissal of the plagiarism claim brought by Dick James Music against George Michael?",
+  "reference_answer": "A musicologist presented a collection of songs from the last hundred years that shared a comparable chord sequence and melody.",
+  "gold_article": "Can't Smile Without You",
+  "gold_chunk_ids": [
+   [
+    10,
+    324792
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What underlying motivation caused Paul Rader to ask Flint's daughter, Hazel, to marry him?",
+  "reference_answer": "Paul sought to advance his personal goals rather than being driven by romantic feeling.",
+  "gold_article": "A Modern Hero",
+  "gold_chunk_ids": [
+   [
+    21,
+    186427
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "How did the agent's successful negotiation concerning Hideki Irabu affect the operational rules of Japanese professional baseball?",
+  "reference_answer": "The transfer led to Nippon Professional Baseball abolishing the reserve clause, which subsequently created a path for Japanese players to compete in Major League Baseball.",
+  "gold_article": "Don Nomura",
+  "gold_chunk_ids": [
+   [
+    23,
+    269594
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "During the week when the contestants were modeling for Hästens beds, which two participants were identified as being in the lowest ranking?",
+  "reference_answer": "Nina Puotiniemi and Saara Sihvonen were the two individuals placed in the bottom group.",
+  "gold_article": "Suomen huippumalli haussa season 3",
+  "gold_chunk_ids": [
+   [
+    22,
+    161730
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What were the professional titles or hereditary ranks of Robert Henley and Bertie, who were two of Henley's younger children?",
+  "reference_answer": "Robert became the 1st Earl of Northington, while Bertie was a churchman and prebendary associated with Bristol.",
+  "gold_article": "Anthony Henley (1667–1711)",
+  "gold_chunk_ids": [
+   [
+    28,
+    54900
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What profession did the subject hold before obtaining his medical qualification?",
+  "reference_answer": "He initially worked as a primary school teacher.",
+  "gold_article": "Seán Murphy (Gaelic footballer)",
+  "gold_chunk_ids": [
+   [
+    11,
+    448390
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which industrialist tried to challenge C. G. Somiah's integrity by offering him shares in Reliance?",
+  "reference_answer": "Dhirubhai Ambani attempted to test his character by giving him stock from the promoter's quota.",
+  "gold_article": "C. G. Somiah",
+  "gold_chunk_ids": [
+   [
+    28,
+    211948
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "In the satirical account of Niatirb, what is the perceived negative consequence of the 'Exmas' observance on those who attend the religious celebration?",
+  "reference_answer": "The priest suggests that the commercial activity and associated rush distract the minds of even the few participants from sacred matters.",
+  "gold_article": "God in the Dock",
+  "gold_chunk_ids": [
+   [
+    9,
+    474102
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific genetic material was determined by Velasco's team concerning the ENTAV 115 Pinot Noir sample in 2007?",
+  "reference_answer": "They finished a 6.5x draft genome and identified a large quantity of genes that are believed to encode elements providing resistance to disease.",
+  "gold_article": "Edmund Mach Foundation",
+  "gold_chunk_ids": [
+   [
+    19,
+    386991
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Regarding the novel *Water for Elephants*, what action did the author take after her initial publisher refused to carry the story?",
+  "reference_answer": "The writer found an alternative publishing house, Algonquin Books of Chapel Hill.",
+  "gold_article": "Sara Gruen",
+  "gold_chunk_ids": [
+   [
+    13,
+    491760
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "According to the provided text, what is the typical duration of an eclipse season, and how often do these periods occur annually?",
+  "reference_answer": "A single eclipse season lasts approximately 35 days, and there are usually two such seasons each year.",
+  "gold_article": "Solar eclipse of December 6, 2067",
+  "gold_chunk_ids": [
+   [
+    21,
+    441364
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What are the specific geographical features of Lugu Lake, including how many peninsulas and islands it possesses, and what is the description of the smallest island?",
+  "reference_answer": "The lake has four prominent peninsulas and five islands. The smallest island, Nixi Island, is an oblong-shaped rock covered with shrubs and moss.",
+  "gold_article": "Lugu Lake",
+  "gold_chunk_ids": [
+   [
+    16,
+    15434
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What time frame did Save the Redwoods League plan to manage the Alder Creek property before transferring it to the U.S. Forest Service?",
+  "reference_answer": "The organization planned to retain and steward the parcel for a period ranging from five to ten years.",
+  "gold_article": "Alder Creek Grove",
+  "gold_chunk_ids": [
+   [
+    18,
+    39865
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What types of environments are featured in the music video, aside from the deciduous forest and the flower garden?",
+  "reference_answer": "The performance takes place in a tropical rainforest and various indoor settings, including a room with striped purple walls and an open-air area.",
+  "gold_article": "Four Leaf Clover (song)",
+  "gold_chunk_ids": [
+   [
+    28,
+    172911
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific journalism award did Chivers receive in 2011 for his reporting concerning the conflicts in Libya and Afghanistan?",
+  "reference_answer": "Chivers won the George Polk Awards in the category of Military Reporting that year.",
+  "gold_article": "C. J. Chivers",
+  "gold_chunk_ids": [
+   [
+    14,
+    463543
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What was the outcome of Leishman's performance at The Open Championship in July 2015?",
+  "reference_answer": "He finished tied for first place with two other golfers after shooting a 64 in the third round and a 66 in the final round.",
+  "gold_article": "Marc Leishman",
+  "gold_chunk_ids": [
+   [
+    20,
+    330055
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific building housed the first regional television studio that was situated outside of a primary urban center?",
+  "reference_answer": "The initial facility was located at the Guildhall in Southampton.",
+  "gold_article": "BBC South Today",
+  "gold_chunk_ids": [
+   [
+    9,
+    204670
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What national ranking did Quince Orchard High School achieve in 2014, according to U.S. News & World Report?",
+  "reference_answer": "The school was ranked 176th in the United States during that year.",
+  "gold_article": "Quince Orchard High School",
+  "gold_chunk_ids": [
+   [
+    10,
+    259968
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "How did the television series director assist the performer in developing his dramatic talents for the production of Bad Genius?",
+  "reference_answer": "The director provided assistance to improve the performer's acting abilities because the character he played was significant within the series.",
+  "gold_article": "Jinjett Wattanasin",
+  "gold_chunk_ids": [
+   [
+    36,
+    439757
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific aspect of Mother Teresa's spiritual life did Fr. Brian Kolodiejchuk feel the movie failed to portray accurately?",
+  "reference_answer": "He believed the film did not fully capture the depth of her faith and perseverance.",
+  "gold_article": "Mother Teresa & Me",
+  "gold_chunk_ids": [
+   [
+    41,
+    151397
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "During the Ukrainian Green holidays, what specific activities did communities undertake to commemorate those who had passed away?",
+  "reference_answer": "People would visit gravesites, conduct religious services, and hold feasts as part of the commemoration ritual.",
+  "gold_article": "Green week",
+  "gold_chunk_ids": [
+   [
+    12,
+    349459
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What was the title of the film where Surjit Bindrakhia first appeared in the Punjabi movie industry?",
+  "reference_answer": "His initial appearance in the Punjabi cinema sector occurred in the film named Anakh Jattan Dee.",
+  "gold_article": "Surjit Bindrakhia",
+  "gold_chunk_ids": [
+   [
+    9,
+    29745
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What actions did the creators take after realizing that the song had similarities to a track by TheFatRat and Laura Brehm?",
+  "reference_answer": "The crew immediately contacted TheFatRat to explain the situation, offering them credit for the song and a small amount of money from the film.",
+  "gold_article": "Ejen Ali The Movie",
+  "gold_chunk_ids": [
+   [
+    35,
+    241462
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What administrative region did Agiez belong to before it was dissolved on August 31, 2006?",
+  "reference_answer": "The municipality was part of the Orbe District.",
+  "gold_article": "Agiez",
+  "gold_chunk_ids": [
+   [
+    7,
+    238299
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What various occupations were held by the inhabitants of property number 56 during the 1834 census?",
+  "reference_answer": "The residents included a widow, a royal cook, a skipper, and an office courier.",
+  "gold_article": "Lille Strandstræde 16",
+  "gold_chunk_ids": [
+   [
+    38,
+    120675
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What financial reason prevented the National Professional Soccer League from receiving approval from the USSFA?",
+  "reference_answer": "The league was unable to gain certification from the USSFA because they declined to remit the required $25,000 fee.",
+  "gold_article": "National Professional Soccer League (1967)",
+  "gold_chunk_ids": [
+   [
+    15,
+    115961
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What condition of Eastern Catholic communities necessitated the creation of the Ordinariate in Argentina?",
+  "reference_answer": "The jurisdiction was established to serve Eastern Catholic faithful who did not possess their own governing hierarchy within the territory.",
+  "gold_article": "Ordinariate for Eastern Catholics in Argentina",
+  "gold_chunk_ids": [
+   [
+    32,
+    258751
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What vessels provided assistance to the crew after the combustion event involving USS Fulton in March 1934?",
+  "reference_answer": "The British destroyer and the merchant ship SS Tsinan helped rescue the personnel.",
+  "gold_article": "USS Fulton (AS-1)",
+  "gold_chunk_ids": [
+   [
+    15,
+    240286
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What structural feature of myristicin explains why its ability to inhibit monoamine oxidase is less strong than that of typical MAOIs?",
+  "reference_answer": "The compound does not possess the basic nitrogen atom that is characteristic of monoamine oxidase inhibitors.",
+  "gold_article": "Myristicin",
+  "gold_chunk_ids": [
+   [
+    4,
+    7198
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Name two institutions outside of Germany with whom Zander conducted collaborative research.",
+  "reference_answer": "He worked with the Swartz Center for Computational Neuroscience Department and the Cognitive Science Department in San Diego, USA, and also collaborated with the Leibniz Institute for Knowledge Media in Tübingen.",
+  "gold_article": "Thorsten O. Zander",
+  "gold_chunk_ids": [
+   [
+    38,
+    390608
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "According to the passage, what reason motivated Jerry Wexler to change the name of the existing music ranking system in June 1949?",
+  "reference_answer": "Wexler felt that the term 'Race Records' was not suitable and did not reflect the music well, preferring the new designation of 'rhythm and blues.'",
+  "gold_article": "Race record",
+  "gold_chunk_ids": [
+   [
+    15,
+    125349
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Where is the historic four-horse carriage, which was decorated with dark green silk, currently exhibited?",
+  "reference_answer": "The carriage is presently displayed as an exhibit at the Latvian Open-air Museum.",
+  "gold_article": "Gallery Park Hotel, Riga",
+  "gold_chunk_ids": [
+   [
+    26,
+    49078
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "On what specific date did Oyunbold make his first official appearance representing the national team of Mongolia?",
+  "reference_answer": "He made his competitive debut on June 14, 2022, during a qualification match against Yemen.",
+  "gold_article": "Oyuntuya Oyunbold",
+  "gold_chunk_ids": [
+   [
+    39,
+    53648
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which individual was responsible for producing the Mexican child telenovela *El diario de Daniela*?",
+  "reference_answer": "Rosy Ocampo produced the series for Televisa.",
+  "gold_article": "El diario de Daniela",
+  "gold_chunk_ids": [
+   [
+    13,
+    253882
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What circumstances compelled Caelestius to travel to Rome and appeal to the current pope?",
+  "reference_answer": "He had been exiled from Constantinople and was a proponent of Pelagianism who had previously been condemned by Innocent I.",
+  "gold_article": "Pope Zosimus",
+  "gold_chunk_ids": [
+   [
+    1,
+    197276
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What action did Shagang Group take in June 2006 that resulted in them obtaining a significant share of Huaigang's ownership?",
+  "reference_answer": "The company purchased a 64.40% interest in Huaigang from various other private investors during that month.",
+  "gold_article": "Huaigang Special Steel",
+  "gold_chunk_ids": [
+   [
+    32,
+    176294
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "According to the provided text, what was the specific reason for placing the cities of Pittsburgh, Cleveland, and Baltimore within the American Football Conference?",
+  "reference_answer": "These three teams were assigned to the AFC primarily to achieve a balance among the two major professional sports leagues.",
+  "gold_article": "1970 NFL season",
+  "gold_chunk_ids": [
+   [
+    8,
+    337530
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What types of artistic endeavors did Fuchs pursue during the 1940s before she moved back to Louisiana?",
+  "reference_answer": "Fuchs worked as a radio actress, participating in soap operas. She also joined an acting group and collaborated with several notable figures.",
+  "gold_article": "Elissa Minet Fuchs",
+  "gold_chunk_ids": [
+   [
+    39,
+    290327
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "According to the Cuban delegation head, what ultimate result would South Africa face regarding its diplomatic efforts?",
+  "reference_answer": "The representative asserted that South Africa would not obtain at the negotiating table anything it was unable to accomplish on the battlefield.",
+  "gold_article": "Tripartite Accord (1988)",
+  "gold_chunk_ids": [
+   [
+    16,
+    3794
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "How does the comic series satirize Earthly customs?",
+  "reference_answer": "The narrative parodies terrestrial culture in Western and Spanish contexts by depicting the absurd reality of life on the planet.",
+  "gold_article": "Goomer",
+  "gold_chunk_ids": [
+   [
+    27,
+    282015
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What surrounding geographical features define the perimeter of the Basatin Jewish Cemetery?",
+  "reference_answer": "The cemetery is bordered by the Ring Road to the south, the Autostrad to the east, the Leather Tanning Company to the north, and the Car Market to the west.",
+  "gold_article": "Basatin cemetery",
+  "gold_chunk_ids": [
+   [
+    41,
+    376795
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What conclusion did the investigation of Vema and Tamayo transform faults lead to concerning the dimensions of plate boundary intersections?",
+  "reference_answer": "The mapping demonstrated that the meeting point between an oceanic ridge and a transform fault is extremely narrow, covering only a few kilometers in area.",
+  "gold_article": "Kenneth C. Macdonald",
+  "gold_chunk_ids": [
+   [
+    33,
+    302104
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What negative reaction did the populace have toward the substantial capital used to facilitate the high-level talks between the two nations?",
+  "reference_answer": "The general public perceived the money as a form of bribery and a method of purchasing the summit, which resulted in a widespread controversy in 2003.",
+  "gold_article": "National Intelligence Service (South Korea)",
+  "gold_chunk_ids": [
+   [
+    5,
+    438649
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What location did Tchaikovsky attend for music theory lessons, and who instructed him?",
+  "reference_answer": "He attended classes at the Mikhailovsky Palace, where Nikolai Zaremba taught him.",
+  "gold_article": "1861 in music",
+  "gold_chunk_ids": [
+   [
+    2,
+    468762
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What lasting commitment did Helen maintain toward Irish independence and her initial husband, even after she married a second time?",
+  "reference_answer": "She remained passionately devoted to Irish freedom and kept the memory of her first spouse.",
+  "gold_article": "Lady Edward FitzGerald",
+  "gold_chunk_ids": [
+   [
+    8,
+    339219
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What secondary organisms are drawn to the structure of microbial mats, and what unique role do some of these organisms play in sealing the surface?",
+  "reference_answer": "Protozoa and diatoms become part of the mat community. Diatoms often seal the surfaces of submerged mats using thin, parchment-like coverings.",
+  "gold_article": "Microbial mat",
+  "gold_chunk_ids": [
+   [
+    18,
+    262137
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific event led to Helm Aiden O’Connor being given 'The Thanks of the Institution' award in 2006?",
+  "reference_answer": "He was honored for his skill and leadership demonstrated while rescuing a surfer on the evening of October 27, 2005.",
+  "gold_article": "Crosshaven Lifeboat Station",
+  "gold_chunk_ids": [
+   [
+    41,
+    187842
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What economic goal did the Brandenburg-Prussian government seek by inviting French religious refugees to settle in their lands?",
+  "reference_answer": "The rulers intended to establish as many professionals, entrepreneurs, and craftsmen as possible among the newcomers.",
+  "gold_article": "French Colony of Magdeburg",
+  "gold_chunk_ids": [
+   [
+    28,
+    203489
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Which athlete, listed in the performance records, has participated in the greatest quantity of contests?",
+  "reference_answer": "Katarina Krpež has played the most games, totaling 146 matches.",
+  "gold_article": "Serbia women's national handball team",
+  "gold_chunk_ids": [
+   [
+    19,
+    288435
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What percentage of the vote did the Conservative Party receive, according to the Opinion Research Centre survey conducted in April?",
+  "reference_answer": "The Conservatives were predicted to win 34% of the votes in Scotland.",
+  "gold_article": "1979 United Kingdom general election in Scotland",
+  "gold_chunk_ids": [
+   [
+    37,
+    270189
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What categories of creative writing are recognized by the Cervantes Prize when selecting its recipients?",
+  "reference_answer": "The award recognizes authors whose works include novels, poetry, short stories, essays, translations, philosophy, or dramas.",
+  "gold_article": "Miguel de Cervantes Prize",
+  "gold_chunk_ids": [
+   [
+    10,
+    228568
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "Based on the text, what political affiliation made it unlikely that the city of Delphi would have supported the invaders?",
+  "reference_answer": "The oracle was closely associated with the Peloponnesian League, which was strongly committed to resisting foreign occupation.",
+  "gold_article": "Aristonice",
+  "gold_chunk_ids": [
+   [
+    42,
+    146475
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What specific professional or educational background was common among the initial group of individuals who helped Hitler establish the Party?",
+  "reference_answer": "Many of these original members held secondary school qualifications or higher education and worked as teachers or commercial clerks.",
+  "gold_article": "Gauleiter",
+  "gold_chunk_ids": [
+   [
+    3,
+    433625
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What circumstances allowed Manny Wilkins Jr. to earn the starting quarterback role at Arizona State University?",
+  "reference_answer": "He initially redshirted his freshman season, and later outperformed Brady White during training camp for his sophomore campaign.",
+  "gold_article": "Manny Wilkins",
+  "gold_chunk_ids": [
+   [
+    32,
+    69664
+   ]
+  ]
+ },
+ {
+  "type": "single",
+  "question": "What concealed passage was found behind the location where the motel proprietor works, leading to a room seen in the seized videos?",
+  "reference_answer": "A hidden door was discovered, which led to a room featured in the pornographic DVDs.",
+  "gold_article": "Head Shots",
+  "gold_chunk_ids": [
+   [
+    27,
+    318149
+   ]
+  ]
  }
 ]

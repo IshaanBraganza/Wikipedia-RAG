@@ -1,15 +1,15 @@
 
 
 # TEST RESULTS:
-# {'CORRECT': 15, 'PARTIAL': 9, 'WRONG': 24}
-# answer quality = 0.406
-# Recall@k where k = 10 is: 0.3191489361702128
+# Counts: [{'total_score': 778, 'average_score': 2.818840579710145}, {'total_score': 2288, 'average_score': 8.289855072463768}, # {'total_score': 1945, 'average_score': 7.047101449275362}]
+# Answer Quality: [0.2818840579710145, 0.8289855072463768, 0.7047101449275363]
+# Recall@k where k = 10 is: 0.425531914893617
 # Retrival Time: 
-#  p50 and p95: [83.59591523 86.40800232]
+#  p50 and p95: [63.99776565 67.1470788 ]
 # Generation Time: 
-#  p50 and p95: [24.41482667 34.66878362]
+#  p50 and p95: [14.50170421 19.88566379]
 # Total Time: 
-#  p50 and p95: [108.5359294  119.08367363]
+#  p50 and p95: [78.91783173 84.42413242]
 
 
 import numpy as np
