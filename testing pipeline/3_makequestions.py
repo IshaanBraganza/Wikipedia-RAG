@@ -44,3 +44,5 @@ def main_3():
 
     with open("questions.json", "w", encoding="utf-8") as f:
         json.dump(questions, f, indent=1, ensure_ascii=False)
+
+main_3()

@@ -6,7 +6,7 @@ import numpy as np
 # TODO: Recall@k and p50 and p98
 
 
-MODEL_NAME = "gemma4:latest"
+MODEL_NAMES = ["gemma4:latest", "llama3.1:8b", "dolphin3:latest"]
 
 PROMPT = """You are grading an answer against a reference answer.
 
@@ -14,17 +14,23 @@ Question: {q}
 Reference answer: {ref}
 Candidate answer: {ans}
 
-Does the candidate give the same key facts as the reference?
-- CORRECT: key facts match, nothing contradicting the reference.
-- PARTIAL: some key facts match but important parts are missing or slightly off.
-- WRONG: key facts are missing, contradicted, or the candidate says it doesn't know.
+Evaluate how accurately the candidate answer matches the reference answer's key facts.
 
-Reply with exactly one word: CORRECT, PARTIAL, or WRONG."""
+Give a score from 0 to 10, where:
+- 1: Fully correct. All key facts match, with nothing contradicting the reference.
+- 7–9: Mostly correct. Key facts match, with only minor inaccuracies or missing details.
+- 4–6: Partially correct. Some key facts match, but important details are missing or slightly inaccurate.
+- 1–3: Mostly incorrect. Very few key facts match, or there are significant inaccuracies.
+- 0: Completely wrong. Key facts are missing, contradicted, or the candidate says it doesn't know.
+
+Consider the overall factual accuracy, not just keyword overlap. Do not penalize the candidate for using different wording or providing additional correct information.
+
+Reply with exactly one integer from 0 to 10. Do not include explanations, labels, or any other text."""
 
 
-def judge(q, ref, ans):
+def judge(q, ref, ans, model_name):
     r = ollama.chat(
-        model=MODEL_NAME,
+        model=model_name,
         messages=[{"role": "user", "content": PROMPT.format(q=q, ref=ref, ans=ans)}],
         options={"temperature": 0, "num_ctx": 4096, "num_predict": 1000},
         think=False,
@@ -60,23 +66,39 @@ def latency():
     print(f"Generation Time: \n p50 and p95: {np.percentile(gen_time, [50, 95])}")
     print(f"Total Time: \n p50 and p95: {np.percentile(total_time, [50, 95])}")
 
-answers = json.load(open("testing pipeline/cosine sim/cosine sim results/answers.json", encoding="utf-8"))
+def get_verdict(model):
+    answers = json.load(open("testing pipeline/cosine sim/cosine sim results/answers.json", encoding="utf-8"))
 
-scores = {"CORRECT": 1.0, "PARTIAL": 0.5, "WRONG": 0.0}
-counts = {"CORRECT": 0, "PARTIAL": 0, "WRONG": 0}
-verdicts = []
+    counts = {"total_score": 0, "average_score": 0}
+    verdicts = []
 
-for line in answers:
-    v = judge(line["question"], line["reference_answer"], line["actual_answer"])
-    counts[v] += 1
-    verdicts.append({"question": line["question"], "verdict": v})
-    print(v, "|", line["question"])
+    for line in answers:
+        v = judge(line["question"], line["reference_answer"], line["actual_answer"], model)
+        counts["total_score"] += int(v)
 
-n = len(verdicts)
-print(counts)
-print(f"answer quality = {sum(scores[v['verdict']] for v in verdicts) / n:.3f}")
+        verdicts.append({"question": line["question"], "verdict": v})
+        print(model, v, "|", line["question"])
 
-json.dump(verdicts, open("testing pipeline/cosine sim/cosine sim results/verdicts.json", "w", encoding="utf-8"), indent=1)
+    n = len(verdicts)
+    average = counts["total_score"] / n if n else 0
+
+    counts["average_score"] = average
+    print(counts)
+    print(f"answer quality = {average:.3f}/10")
+
+    json.dump(verdicts, open(f"testing pipeline/cosine sim/cosine sim results/verdicts_model_{model}.json", "w", encoding="utf-8"), indent=1)
+
+    return counts, average / 10
+
+counts, answer_qualities = [], []
+
+for m in MODEL_NAMES:
+    count, answer_quality = get_verdict(m)
+    counts.append(count)
+    answer_qualities.append(answer_quality)
+
+print(f"Counts: {counts}")
+print(f"Answer Quality: {answer_qualities}")
 
 recallk()
 latency()

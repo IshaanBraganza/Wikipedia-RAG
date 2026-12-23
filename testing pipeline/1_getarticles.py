@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 import random
 
-random.seed(2351341)
+random.seed(9876543)
 
 def get_unique_article_names(folder: str, pattern: str = "*.jsonl") -> list[str]:
     seen = set()
@@ -33,7 +33,7 @@ def main_1():
     names = get_unique_article_names(folder)
 
     print(f"Found {len(names)} unique articles\n")
-    for _ in range(250):
+    for _ in range(1000):
         num = random.randint(0, len(names) - 1)
         while num in file_nums:
             num = random.randint(0, len(names) - 1)
@@ -43,3 +43,5 @@ def main_1():
     for v in file_nums:
         final_name_list.append(names[v])
     print(final_name_list)
+
+main_1()
