@@ -1,9 +1,12 @@
 
 
 # TEST RESULTS:
-# Counts: [{'total_score': 778, 'average_score': 2.818840579710145}, {'total_score': 2288, 'average_score': 8.289855072463768}, # {'total_score': 1945, 'average_score': 7.047101449275362}]
-# Answer Quality: [0.2818840579710145, 0.8289855072463768, 0.7047101449275363]
-# Recall@k where k = 10 is: 0.425531914893617
+# Counts: [{'total_score': 1395, 'average_score': 5.054347826086956}, {'total_score': 1833, 'average_score': 6.641304347826087}, {'total_score': 2051, 'average_score': 7.431159420289855}]
+
+# Answer Quality: [0.5054347826086956, 0.6641304347826087, 0.7431159420289856]
+
+# Recall@k where k = 10 is: 0.4254545454545455
+
 # Retrival Time: 
 #  p50 and p95: [63.99776565 67.1470788 ]
 # Generation Time: 

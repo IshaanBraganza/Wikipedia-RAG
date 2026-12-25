@@ -3,27 +3,24 @@ import json
 import numpy as np
 
 
-# TODO: Recall@k and p50 and p98
-
-
 MODEL_NAMES = ["gemma4:latest", "llama3.1:8b", "dolphin3:latest"]
 
-PROMPT = """You are grading an answer against a reference answer.
+PROMPT = """You are a strict grader. Compare the candidate answer to the reference answer.
 
 Question: {q}
 Reference answer: {ref}
 Candidate answer: {ans}
 
-Evaluate how accurately the candidate answer matches the reference answer's key facts.
+Rules:
+- The candidate must directly answer the question asked. If it only gives related or background information without answering the question, it is WRONG.
+- Extra correct detail is fine only if the question is also answered.
 
 Give a score from 0 to 10, where:
-- 1: Fully correct. All key facts match, with nothing contradicting the reference.
+- 10: Fully correct. All key facts match, with nothing contradicting the reference.
 - 7–9: Mostly correct. Key facts match, with only minor inaccuracies or missing details.
 - 4–6: Partially correct. Some key facts match, but important details are missing or slightly inaccurate.
 - 1–3: Mostly incorrect. Very few key facts match, or there are significant inaccuracies.
 - 0: Completely wrong. Key facts are missing, contradicted, or the candidate says it doesn't know.
-
-Consider the overall factual accuracy, not just keyword overlap. Do not penalize the candidate for using different wording or providing additional correct information.
 
 Reply with exactly one integer from 0 to 10. Do not include explanations, labels, or any other text."""
 
@@ -32,7 +29,7 @@ def judge(q, ref, ans, model_name):
     r = ollama.chat(
         model=model_name,
         messages=[{"role": "user", "content": PROMPT.format(q=q, ref=ref, ans=ans)}],
-        options={"temperature": 0, "num_ctx": 4096, "num_predict": 1000},
+        options={"temperature": 0, "num_ctx": 4096, "num_predict": 400},
         think=False,
         keep_alive="30m",
     )
@@ -40,7 +37,7 @@ def judge(q, ref, ans, model_name):
 
 def recallk():
     in_k_10 = 0
-    for i in range(48):
+    for i in range(275):
         chunks = []
         inf = json.load(open(f"testing pipeline/cosine sim/chunks/chunks_{i}.json", encoding="utf-8"))
         for l in inf: chunks.append(l["chunk"])
@@ -50,7 +47,7 @@ def recallk():
         for l in candidiates:
             if l["chunk"] in chunks:
                 in_k_10 += 1
-    print(f"Recall@k where k = 10 is: {in_k_10 / 47}")
+    print(f"Recall@k where k = 10 is: {in_k_10 / 275}")
 
 def latency():
     retrival_time, gen_time, total_time = [], [], []
