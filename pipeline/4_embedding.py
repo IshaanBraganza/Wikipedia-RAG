@@ -6,7 +6,7 @@ model = SentenceTransformer('all-MiniLM-L6-v2')
 
 base_dir = "/Volumes/Windows&Mac/Wikipedia Files/"
 
-for i in range(1, 42):
+for i in range(1, 43):
     chunks = []
     with open(f"{base_dir}chunks/output_{i}.jsonl", 'r', encoding='utf-8') as file:
         for line in file:

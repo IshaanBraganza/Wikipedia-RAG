@@ -36,18 +36,23 @@ def judge(q, ref, ans, model_name):
     return r["message"]["content"].upper()
 
 def recallk():
-    in_k_10 = 0
-    for i in range(275):
-        chunks = []
-        inf = json.load(open(f"testing pipeline/cosine sim/chunks/chunks_{i}.json", encoding="utf-8"))
-        for l in inf: chunks.append(l["chunk"])
+    with open("testing pipeline/testing jsons/eval_candidates.json", encoding="utf-8") as f:
+        candidates = json.load(f)
+
+    hits = 0
+    for i, candidate in enumerate(candidates):
+        try:
+            with open(f"testing pipeline/cosine sim/chunks/chunks_{i}.json", encoding="utf-8") as f:
+                retrieved = json.load(f)
+
+            top_k_chunks = [item["chunk"] for item in retrieved]
+            if candidate["chunk"] in top_k_chunks:
+                hits += 1
+        except Exception as e:
+            print(f"ERROR: {e}")
 
 
-        candidiates = json.load(open("testing pipeline/testing jsons/eval_candidates.json", encoding="utf-8"))
-        for l in candidiates:
-            if l["chunk"] in chunks:
-                in_k_10 += 1
-    print(f"Recall@k where k = 10 is: {in_k_10 / 275}")
+    print(f"Recall@10 is: {hits / len(candidates):.4f}")
 
 def latency():
     retrival_time, gen_time, total_time = [], [], []
@@ -90,12 +95,24 @@ def get_verdict(model):
 counts, answer_qualities = [], []
 
 for m in MODEL_NAMES:
-    count, answer_quality = get_verdict(m)
-    counts.append(count)
-    answer_qualities.append(answer_quality)
+   count, answer_quality = get_verdict(m)
+   counts.append(count)
+   answer_qualities.append(answer_quality)
 
 print(f"Counts: {counts}")
 print(f"Answer Quality: {answer_qualities}")
 
 recallk()
 latency()
+
+
+# Counts: [{'total_score': 1565, 'average_score': 5.670289855072464}, {'total_score': 1909, 'average_score': 6.916666666666667}, {'total_score': 2090, 'average_score': 7.572463768115942}]
+# Answer Quality: [0.5670289855072463, 0.6916666666666667, 0.7572463768115942]
+
+# Recall@10 is: 0.5036
+# Retrival Time: 
+#  p50 and p95: [70.40685175 84.22588348]
+# Generation Time: 
+#  p50 and p95: [17.62092781 30.25196272]
+# Total Time: 
+#  p50 and p95: [ 88.39752727 113.99681747]
